@@ -107,9 +107,7 @@
         <button data-tab="bulog" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
           <i data-lucide="shield-check" class="w-4 h-4"></i> Bulog & HET
         </button>
-        <button data-tab="upload" class="tab-btn whitespace-nowrap inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition">
-          <i data-lucide="upload-cloud" class="w-4 h-4"></i> Upload IPH
-        </button>
+
       </nav>
     </div>
   </header>
@@ -370,54 +368,73 @@
       </div>
     </section>
 
-    <!-- ======================= TAB 3: HARGA HARIAN (SIMULASI) ======================= -->
+    <!-- ======================= TAB 3: HARGA HARIAN (LIVE SP2KP) ======================= -->
     <section id="tab-harian" class="tab-panel hidden space-y-5">
-      <div class="rounded-2xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-800/60 px-4 py-3 flex items-start gap-2.5 text-xs text-amber-800 dark:text-amber-200">
-        <i data-lucide="info" class="w-4 h-4 shrink-0 mt-0.5"></i>
-        <div><strong>Data Contoh / Simulasi:</strong> Harga harian di tab ini hanya contoh untuk memperlihatkan alur kerja EWS, filter tanggal (<em>Time Travel</em>), dan ekspor CSV. Nanti di GitHub Pages, data ini otomatis diisi tiap hari oleh GitHub Actions dari API SP2KP Kemendag.</div>
+      <!-- Loading State -->
+      <div id="harianLoading" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-10 text-center shadow-sm space-y-3">
+        <div class="w-10 h-10 rounded-full border-4 border-emerald-200 border-t-emerald-600 animate-spin mx-auto"></div>
+        <div class="text-sm font-semibold text-slate-700 dark:text-slate-200">Memuat data harga terbaru dari SP2KP Kemendag RI…</div>
+        <div class="text-xs text-slate-400">Mohon tunggu sebentar.</div>
       </div>
 
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
-        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
-          <div>
-            <h2 class="text-base font-bold">Pantauan Harga Komoditas Harian</h2>
-            <p class="text-xs text-slate-500 dark:text-slate-400">Ambang EWS SIGMA: <span class="text-emerald-600 font-semibold">Aman (&lt;1,0%)</span> · <span class="text-amber-600 font-semibold">Waspada (1,0%–2,9%)</span> · <span class="text-rose-600 font-semibold">Siaga (≥3,0%)</span></p>
-          </div>
-          <div class="flex flex-wrap items-center gap-2">
-            <select id="dailyDateSelect" aria-label="Pilih tanggal" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer"></select>
-            <input id="dailySearch" type="text" placeholder="Cari komoditas..." class="px-3 py-1.5 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 w-40 sm:w-48" />
-            <button id="btnExportCsv" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition">
-              <i data-lucide="download" class="w-3.5 h-3.5"></i> Unduh CSV
-            </button>
-          </div>
+      <!-- Empty / Unavailable State -->
+      <div id="harianEmpty" class="hidden bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-10 text-center shadow-sm space-y-3">
+        <div class="w-12 h-12 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center mx-auto">
+          <i data-lucide="cloud-off" class="w-6 h-6"></i>
         </div>
-
-        <div class="flex flex-wrap items-center gap-1.5" id="dailyStatusFilters">
-          <button data-ews="all" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Semua</button>
-          <button data-ews="siaga" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Siaga (≥3%)</button>
-          <button data-ews="waspada" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Waspada (1–2,9%)</button>
-          <button data-ews="aman" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Aman (&lt;1%)</button>
-        </div>
-
-        <div class="relative h-64 w-full pt-2">
-          <canvas id="dailyChart"></canvas>
-        </div>
-        <div class="text-[11px] text-slate-500 dark:text-slate-400 text-center" id="dailyChartCaption">Tren 7 hari harga rata-rata contoh: Cabai Rawit Merah & Cabai Merah Keriting</div>
+        <div class="text-sm sm:text-base font-bold text-slate-800 dark:text-slate-100" id="harianEmptyTitle">Data harga harian belum dapat dimuat</div>
+        <p class="text-xs text-slate-500 dark:text-slate-400 max-w-md mx-auto" id="harianEmptyDesc">Layanan data SP2KP Kemendag RI sedang tidak dapat dijangkau saat ini. Silakan coba kembali beberapa saat lagi.</p>
       </div>
 
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm overflow-x-auto">
-        <table class="w-full text-xs sm:text-sm text-left">
-          <thead>
-            <tr class="border-b border-slate-200 dark:border-slate-800 text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              <th class="py-2.5 px-2">Komoditas</th>
-              <th class="py-2.5 px-2 text-right">Harga (Rp)</th>
-              <th class="py-2.5 px-2 text-right">Hari Seb. (Rp)</th>
-              <th class="py-2.5 px-2 text-right">Perubahan</th>
-              <th class="py-2.5 px-2 text-center">Status EWS</th>
-            </tr>
-          </thead>
-          <tbody id="dailyTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/70"></tbody>
-        </table>
+      <!-- Live Content -->
+      <div id="harianContent" class="hidden space-y-5">
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+            <div>
+              <div class="flex items-center gap-2">
+                <h2 class="text-base font-bold">Pantauan Harga Komoditas Harian</h2>
+                <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold bg-emerald-50 text-emerald-700 dark:bg-emerald-950/60 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/70">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Live SP2KP
+                </span>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5" id="harianSubtitle">Sumber: SP2KP Kemendag RI · Ambang EWS: Aman &lt;1,0% · Waspada 1,0–2,9% · Siaga ≥3,0%</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+              <select id="dailyDateSelect" aria-label="Pilih tanggal" class="hidden px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 cursor-pointer"></select>
+              <input id="dailySearch" type="text" placeholder="Cari komoditas..." class="px-3 py-1.5 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/40 w-40 sm:w-48" />
+              <button id="btnExportCsv" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition">
+                <i data-lucide="download" class="w-3.5 h-3.5"></i> Unduh CSV
+              </button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5" id="dailyStatusFilters">
+            <button data-ews="all" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Semua</button>
+            <button data-ews="siaga" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Siaga (≥3%)</button>
+            <button data-ews="waspada" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Waspada (1–2,9%)</button>
+            <button data-ews="aman" class="ews-filter-btn px-3 py-1 rounded-full text-xs font-semibold transition">Aman (&lt;1%)</button>
+          </div>
+
+          <div id="dailyChartWrap" class="hidden relative h-64 w-full pt-2">
+            <canvas id="dailyChart"></canvas>
+          </div>
+          <div id="dailyNoticeBox" class="hidden rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/70 dark:border-slate-700/70 px-4 py-3 text-xs text-slate-600 dark:text-slate-300"></div>
+        </div>
+
+        <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm text-left">
+            <thead>
+              <tr class="border-b border-slate-200 dark:border-slate-800 text-[11px] uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th class="py-2.5 px-2">Komoditas</th>
+                <th class="py-2.5 px-2 text-right">Harga (Rp)</th>
+                <th class="py-2.5 px-2 text-right">Hari Seb. (Rp)</th>
+                <th class="py-2.5 px-2 text-right">Perubahan</th>
+                <th class="py-2.5 px-2 text-center">Status EWS</th>
+              </tr>
+            </thead>
+            <tbody id="dailyTableBody" class="divide-y divide-slate-100 dark:divide-slate-800/70"></tbody>
+          </table>
+        </div>
       </div>
     </section>
 
@@ -426,7 +443,7 @@
       <div class="rounded-2xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200/80 dark:border-emerald-800/60 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs text-emerald-900 dark:text-emerald-200">
         <div class="flex items-start gap-2.5">
           <i data-lucide="shield-check" class="w-4 h-4 shrink-0 mt-0.5 text-emerald-600 dark:text-emerald-400"></i>
-          <div><strong>Acuan HET Zona 1 (Referensi Repo SIGMA):</strong> Beras Premium Rp14.900, Beras Medium Rp13.500 (<em>README SIGMA / Kepka Bapanas 299/2025</em>), Beras SPHP Rp12.500, dan Minyakita Rp15.700. <em>Harga pasar masih contoh/simulasi hingga terhubung ke API SP2KP Kemendag.</em></div>
+          <div><strong>Acuan HET Zona 1 (Referensi Repo SIGMA):</strong> Beras Premium Rp14.900, Beras Medium Rp13.500 (<em>Kepka Bapanas No. 299 Tahun 2025</em>), Beras SPHP Rp12.500, dan Minyakita Rp15.700. <em>Harga pasar otomatis ditarik dari API SP2KP Kemendag RI.</em></div>
         </div>
         <button id="btnDownloadHetJson" class="inline-flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white shrink-0 transition">
           <i data-lucide="download" class="w-3.5 h-3.5"></i> Unduh het_bulog.json
@@ -436,8 +453,44 @@
       <div id="hetGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
     </section>
 
-    <!-- ======================= TAB 5: UPLOAD IPH ======================= -->
+    <!-- ======================= ROUTE KHUSUS: #/admin (Upload IPH & Kelola Hash) ======================= -->
     <section id="tab-upload" class="tab-panel hidden space-y-5">
+      <!-- Admin Header Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-bold bg-slate-900 text-white dark:bg-slate-100 dark:text-slate-900">
+            <i data-lucide="shield" class="w-3.5 h-3.5"></i> Mode Admin
+          </span>
+          <span class="text-xs text-slate-500 dark:text-slate-400">Halaman ini tidak tampil di menu utama publik.</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="btnAdminBackHome" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Kembali ke Dashboard
+          </button>
+          <button id="btnAdminLock" class="hidden inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-950 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800 transition">
+            <i data-lucide="log-out" class="w-3.5 h-3.5"></i> Keluar Admin
+          </button>
+        </div>
+      </div>
+
+      <!-- Admin Passcode Gate (SHA-256) -->
+      <div id="adminGateCard" class="max-w-md mx-auto my-8 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-6 sm:p-7 shadow-sm text-center space-y-4">
+        <div class="w-12 h-12 rounded-2xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 flex items-center justify-center mx-auto">
+          <i data-lucide="shield-alert" class="w-6 h-6"></i>
+        </div>
+        <div class="space-y-1">
+          <h2 class="text-base sm:text-lg font-bold tracking-tight">Panel Admin</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Khusus admin/tim pengelola untuk <strong>Upload IPH</strong>, pengaturan GitHub PAT, dan membuat <strong>Hash Passcode</strong> baru.</p>
+        </div>
+        <form id="adminGateForm" class="space-y-3">
+          <input id="adminPasscodeInput" type="password" placeholder="Masukkan passcode admin..." autocomplete="off" class="w-full px-4 py-2.5 rounded-xl text-sm text-center font-semibold tracking-wider bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-slate-500/40" />
+          <div id="adminGateError" class="hidden text-xs font-semibold text-rose-600 dark:text-rose-400">Passcode admin tidak sesuai.</div>
+          <button type="submit" class="w-full py-2.5 rounded-xl text-sm font-semibold bg-slate-900 hover:bg-slate-800 dark:bg-emerald-600 dark:hover:bg-emerald-700 text-white transition shadow-sm">Masuk Panel Admin</button>
+        </form>
+        <p class="text-[11px] text-slate-400">Diverifikasi menggunakan hash SHA-256 terpisah dari passcode pembaca IPH.</p>
+      </div>
+
+      <div id="adminUnlockedWrap" class="hidden space-y-5">
       <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-5 sm:p-6 shadow-sm space-y-5">
         <div>
           <h2 class="text-base sm:text-lg font-bold tracking-tight">Unggah Excel IPH Mingguan</h2>
@@ -523,7 +576,7 @@
           <i data-lucide="key-round" class="w-5 h-5 text-emerald-600 dark:text-emerald-400"></i>
           <h3 class="text-sm sm:text-base font-bold">Buat Hash Passcode Baru (Admin)</h3>
         </div>
-        <p class="text-xs text-slate-500 dark:text-slate-400">Ingin mengganti passcode untuk tab <strong>Peta &amp; IPH</strong>? Ketik passcode baru di bawah untuk membuat hash SHA-256 yang aman ditempel ke variabel <code>IPH_PASSCODE_HASH</code> di kode Anda.</p>
+        <p class="text-xs text-slate-500 dark:text-slate-400">Ingin mengganti passcode pembaca IPH atau passcode admin? Ketik passcode baru di bawah untuk membuat hash SHA-256 lalu tempel ke variabel <code>IPH_PASSCODE_HASH</code> atau <code>ADMIN_PASSCODE_HASH</code> di kode Anda.</p>
         <div class="flex flex-col sm:flex-row gap-2">
           <input id="newPasscodeForHash" type="text" placeholder="Ketik passcode baru..." class="flex-1 px-3 py-2 rounded-xl text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-emerald-500/40" />
           <button id="btnGenHash" class="px-4 py-2 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-700 text-white transition shrink-0">Buat Hash SHA-256</button>
@@ -533,12 +586,13 @@
           <button id="btnCopyHash" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 transition shrink-0">Salin</button>
         </div>
       </div>
+      </div>
     </section>
 
   </main>
 
   <footer class="max-w-7xl mx-auto px-4 sm:px-6 py-6 text-center text-[11px] text-slate-500 dark:text-slate-400 border-t border-slate-200/70 dark:border-slate-800/70 mt-6">
-    Pantau Harga Jateng · Terinspirasi dari <span class="font-semibold">SIGMA</span> (BPS Kab. Mojokerto, MIT License) · Data IPH M3 Desember 2026 &amp; peta TopoJSON dari unggahan pengguna (360 Kab/Kota, 26 Jateng, 38 Provinsi).
+    Pantau Harga Jateng · Terinspirasi dari <span class="font-semibold">SIGMA</span> (BPS Kab. Mojokerto, MIT License) · Data IPH M3 Desember 2026 &amp; peta TopoJSON dari unggahan pengguna (360 Kab/Kota, 26 Jateng, 38 Provinsi) · <a href="#/admin" class="opacity-60 hover:opacity-100 underline decoration-dotted">Admin</a>
   </footer>
 
   <!-- Toast Container -->
@@ -623,22 +677,8 @@
       '3375': ['3326', '3325']
     };
 
-    // Illustrative Sample Daily Prices (clearly labeled as Simulasi in UI)
-    const SAMPLE_DATES = ['2026-12-14', '2026-12-15', '2026-12-16', '2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20'];
-    const SAMPLE_COMMODITIES = [
-      { name: 'Cabai Rawit Merah', unit: 'kg', series: [62000, 63500, 65000, 66500, 68000, 69500, 72000] },
-      { name: 'Cabai Merah Keriting', unit: 'kg', series: [48000, 49000, 49500, 51000, 52000, 53500, 54800] },
-      { name: 'Telur Ayam Ras', unit: 'kg', series: [28500, 28500, 29000, 29200, 29500, 29800, 30200] },
-      { name: 'Daging Ayam Ras', unit: 'kg', series: [35000, 35200, 35500, 35500, 36000, 36200, 36500] },
-      { name: 'Bawang Merah', unit: 'kg', series: [34000, 34200, 34000, 34500, 34500, 34800, 35000] },
-      { name: 'Bawang Putih Honan', unit: 'kg', series: [39000, 39000, 39200, 39200, 39500, 39500, 39600] },
-      { name: 'Beras Medium', unit: 'kg', series: [13200, 13200, 13200, 13100, 13100, 13000, 13000] },
-      { name: 'Minyak Goreng MinyaKita', unit: 'ltr', series: [16500, 16500, 16600, 16600, 16700, 16700, 16800] },
-      { name: 'Gula Pasir Curah', unit: 'kg', series: [17500, 17500, 17500, 17500, 17600, 17600, 17600] },
-      { name: 'Daging Sapi Murni', unit: 'kg', series: [132000, 132000, 132500, 132500, 133000, 133000, 133500] }
-    ];
-
-    const IPH_PASSCODE_HASH = '1c4a42c6991663ab666c488ae00afa6274a207da55b58f075026fedeb407153e'; // Default demo: jateng2026
+    const IPH_PASSCODE_HASH = '1c4a42c6991663ab666c488ae00afa6274a207da55b58f075026fedeb407153e'; // Default demo pembaca IPH: jateng2026
+    const ADMIN_PASSCODE_HASH = '2b75c03461edf8c6f1db5be8546ff7c79f5e29aa7687f3e768b2b33f1ec23db9'; // Default demo admin: adminjateng2026
 
     const HET_META = {
       zona: 'Zona 1 / Nasional',
@@ -647,10 +687,25 @@
     };
 
     const SAMPLE_HET = [
-      { key_name: 'premium', variant_id: 7, name: 'Beras Premium', unit: 'kg', price: 15100, het: 14900, note: 'SP2KP #7 · Acuan Zona 1 SIGMA' },
-      { key_name: 'medium', variant_id: 6, name: 'Beras Medium', unit: 'kg', price: 13000, het: 13500, note: 'SP2KP #6 · README SIGMA (code: 12.500)' },
-      { key_name: 'sphp', variant_id: 8, name: 'Beras SPHP Bulog', unit: 'kg', price: 12300, het: 12500, note: 'SP2KP #8 · Acuan Zona 1 SIGMA' },
-      { key_name: 'minyakita', variant_id: 47, name: 'Minyakita', unit: 'liter', price: 16800, het: 15700, note: 'SP2KP #47 · Acuan Zona 1 SIGMA' }
+      { key_name: 'premium', variant_id: 51, name: 'Beras Premium', unit: 'kg', price: null, het: 14900, note: 'SP2KP #51 · Acuan Zona 1 SIGMA' },
+      { key_name: 'medium', variant_id: 52, name: 'Beras Medium', unit: 'kg', price: null, het: 13500, note: 'SP2KP #52 · Acuan Zona 1 (Kepka Bapanas 299/2025)' },
+      { key_name: 'sphp', variant_id: 1, name: 'Beras SPHP Bulog', unit: 'kg', price: null, het: 12500, note: 'SP2KP #1 · Acuan Zona 1 SIGMA' },
+      { key_name: 'minyakita', variant_id: 18, name: 'Minyakita', unit: 'lt', price: null, het: 15700, note: 'SP2KP #18 · Acuan Zona 1 SIGMA' }
+    ];
+
+    // Daftar 11 variant_id SP2KP pilihan (langsung dipanggil via POST FormData).
+    const MONITORED_VARIANTS = [
+      { variant_id: 1, name: 'Beras SPHP Bulog', unit: 'kg' },
+      { variant_id: 2, name: 'Cabai Merah Keriting', unit: 'kg' },
+      { variant_id: 9, name: 'Cabai Merah Besar', unit: 'kg' },
+      { variant_id: 10, name: 'Cabai Rawit Merah', unit: 'kg' },
+      { variant_id: 14, name: 'Gula Pasir Curah', unit: 'kg' },
+      { variant_id: 18, name: 'Minyakita', unit: 'lt' },
+      { variant_id: 25, name: 'Telur Ayam Ras', unit: 'kg' },
+      { variant_id: 27, name: 'Daging Ayam Ras', unit: 'kg' },
+      { variant_id: 39, name: 'Bawang Putih Kating', unit: 'kg' },
+      { variant_id: 51, name: 'Beras Premium', unit: 'kg' },
+      { variant_id: 52, name: 'Beras Medium', unit: 'kg' }
     ];
 
     // =========================================================================
@@ -668,11 +723,18 @@
       mapScope: 'jateng', // 'jateng' | 'indonesia'
       mapSearch: '',
       mapSort: 'iph_desc',
-      dailyDateIdx: SAMPLE_DATES.length - 1,
+      dailyDateIdx: 0,
+      sp2kpStatus: 'idle', // 'idle' | 'loading' | 'ready' | 'error'
+      sp2kpVariants: [],
+      sp2kpDates: [],
+      sp2kpRows: [],
+      sp2kpLastUpdated: null,
+      sp2kpDailyAvailable: false,
       dailySearch: '',
       dailyEws: 'all',
       theme: 'light',
       iphUnlocked: false,
+      adminUnlocked: false,
       pendingUpload: null
     };
 
@@ -775,6 +837,7 @@
       }
       state.showProvBenchmark = Boolean(savedProv);
       state.iphUnlocked = Boolean(storage.get('phj_iph_unlocked', false));
+      state.adminUnlocked = Boolean(storage.get('phj_admin_unlocked', false));
 
       // URL query params take priority
       try {
@@ -812,7 +875,14 @@
       }
       persistPreferences();
       syncSelectors();
+      state.sp2kpStatus = 'idle';
+      state.sp2kpDailyAvailable = false;
+      state.sp2kpDates = [];
+      state.sp2kpRows = [];
+      SAMPLE_HET.forEach(h => { h.price = null; });
       renderRingkasan();
+      if (state.activeTab === 'harian') renderHarian();
+      if (state.activeTab === 'bulog') renderBulog();
       if (state.activeTab === 'peta') {
         renderMap();
         renderMapTable();
@@ -872,6 +942,7 @@
       }
       if (tabId === 'harian') renderHarian();
       if (tabId === 'bulog') renderBulog();
+      if (tabId === 'upload') renderAdminGate();
       if (window.lucide) lucide.createIcons();
     }
 
@@ -1077,6 +1148,37 @@
         wrap.classList.add('hidden');
       }
       if (window.lucide) lucide.createIcons();
+    }
+
+    function renderAdminGate() {
+      const gate = document.getElementById('adminGateCard');
+      const wrap = document.getElementById('adminUnlockedWrap');
+      const lockBtn = document.getElementById('btnAdminLock');
+      if (!gate || !wrap) return;
+      if (state.adminUnlocked) {
+        gate.classList.add('hidden');
+        wrap.classList.remove('hidden');
+        if (lockBtn) lockBtn.classList.remove('hidden');
+      } else {
+        gate.classList.remove('hidden');
+        wrap.classList.add('hidden');
+        if (lockBtn) lockBtn.classList.add('hidden');
+      }
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function checkRouteFromUrl() {
+      const h = (window.location.hash || '').toLowerCase();
+      let isAdminQuery = false;
+      try {
+        const params = new URLSearchParams(window.location.search);
+        isAdminQuery = params.has('admin');
+      } catch (e) {}
+      if (h === '#admin' || h === '#/admin' || isAdminQuery) {
+        switchTab('upload');
+        return true;
+      }
+      return false;
     }
 
     function renderMapControls() {
@@ -1326,14 +1428,213 @@
     }
 
     // =========================================================================
-    // 7. Render TAB 3: HARGA HARIAN (SIMULASI)
+    // 7. Render TAB 3: HARGA HARIAN (AUTO LIVE SP2KP, TANPA SIMULASI)
     // =========================================================================
-    function renderHarian() {
-      const sel = document.getElementById('dailyDateSelect');
-      if (!sel.options.length) {
-        sel.innerHTML = SAMPLE_DATES.map((d, i) => `<option value="${i}">${d}</option>`).join('');
+    async function ensureSp2kpLoaded() {
+      if (state.sp2kpStatus === 'loading' || state.sp2kpStatus === 'ready') return;
+      state.sp2kpStatus = 'loading';
+      renderHarianView();
+
+      const endDate = new Date();
+      const startDate = new Date(Date.now() - 14 * 86400000);
+      const pad2 = (n) => String(n).padStart(2, '0');
+      const fmtIso = (d) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+      const urlDaily = 'https://api-sp2kp.kemendag.go.id/report/api/average-price/export-variant-daily-json';
+
+      const fetchOneVariant = async (meta) => {
+        const fd = new FormData();
+        fd.append('start_date', fmtIso(startDate));
+        fd.append('end_date', fmtIso(endDate));
+        fd.append('level', '3');
+        fd.append('variant_id', String(meta.variant_id));
+        fd.append('kode_provinsi', '33');
+        fd.append('kode_kab_kota', state.focusCode || '3374');
+        fd.append('skip_sat_sun', 'true');
+        fd.append('tipe_komoditas', '1');
+        // Jangan set Content-Type manual saat memakai FormData
+        const resp = await fetch(urlDaily, {
+          method: 'POST',
+          headers: { 'Accept': 'application/json' },
+          body: fd
+        });
+        if (!resp.ok) return null;
+        const json = await resp.json();
+        return { meta, json };
+      };
+
+      try {
+        const results = await Promise.all(MONITORED_VARIANTS.map(m => fetchOneVariant(m).catch(() => null)));
+        const valid = results.filter(Boolean);
+        state.sp2kpLastUpdated = new Date();
+        state.sp2kpVariants = MONITORED_VARIANTS.map(m => ({ id: m.variant_id, name: m.name, unit: m.unit }));
+
+        const dateSet = new Set();
+        const parsedRows = [];
+        for (const { meta, json } of valid) {
+          const seriesMap = extractSeriesFromSp2kp(json);
+          if (!seriesMap.size) continue;
+          for (const d of seriesMap.keys()) dateSet.add(d);
+          parsedRows.push({
+            variant_id: meta.variant_id,
+            name: meta.name,
+            unit: meta.unit || 'kg',
+            seriesMap
+          });
+        }
+
+        if (parsedRows.length && dateSet.size) {
+          const dates = Array.from(dateSet).sort();
+          const rows = parsedRows.map(r => ({
+            variant_id: r.variant_id,
+            name: r.name,
+            unit: r.unit,
+            series: dates.map(d => r.seriesMap.get(d) ?? null)
+          }));
+          state.sp2kpDates = dates;
+          state.sp2kpRows = rows;
+          state.dailyDateIdx = Math.max(0, dates.length - 1);
+          state.sp2kpDailyAvailable = true;
+
+          // Sinkronisasi harga terbaru ke kartu Bulog & HET
+          SAMPLE_HET.forEach(h => {
+            const match = rows.find(r => Number(r.variant_id) === Number(h.variant_id));
+            if (match) {
+              for (let k = match.series.length - 1; k >= 0; k--) {
+                if (match.series[k] !== null && match.series[k] > 0) {
+                  h.price = match.series[k];
+                  break;
+                }
+              }
+            }
+          });
+        } else {
+          state.sp2kpDailyAvailable = false;
+        }
+
+        state.sp2kpStatus = valid.length ? 'ready' : 'error';
+      } catch (err) {
+        state.sp2kpStatus = 'error';
       }
-      sel.value = String(state.dailyDateIdx);
+
+      if (state.activeTab === 'harian') renderHarianView();
+      if (state.activeTab === 'bulog') renderBulog();
+    }
+
+    function extractSeriesFromSp2kp(payload) {
+      const map = new Map();
+      if (!payload) return map;
+      const walk = (node) => {
+        if (!node) return;
+        if (Array.isArray(node)) {
+          node.forEach(walk);
+          return;
+        }
+        if (typeof node === 'object') {
+          const dRaw = node.date ?? node.tanggal ?? node.tgl ?? node.hari ?? node.periode ?? null;
+          const pRaw = node.price ?? node.harga ?? node.avg_price ?? node.average_price ?? node.nilai ?? node.value ?? null;
+          if (dRaw !== null && pRaw !== null) {
+            const dStr = String(dRaw).slice(0, 10);
+            const pNum = Number(String(pRaw).replace(/[^0-9.-]/g, ''));
+            if (/^\d{4}-\d{2}-\d{2}$/.test(dStr) && Number.isFinite(pNum) && pNum > 0) {
+              map.set(dStr, pNum);
+              return;
+            }
+          }
+          // Handle key-value date objects like { "2026-12-21": 14500 }
+          for (const [k, v] of Object.entries(node)) {
+            if (/^\d{4}-\d{2}-\d{2}/.test(k)) {
+              const pNum = Number(String(v).replace(/[^0-9.-]/g, ''));
+              if (Number.isFinite(pNum) && pNum > 0) map.set(k.slice(0, 10), pNum);
+            } else if (v && typeof v === 'object') {
+              walk(v);
+            }
+          }
+        }
+      };
+      walk(payload);
+      return map;
+    }
+
+    function normalizeSp2kpDaily(payload, variants) {
+      const list = Array.isArray(payload?.data) ? payload.data : (Array.isArray(payload) ? payload : []);
+      if (!list.length) return { dates: [], rows: [] };
+      const varMap = new Map(variants.map(v => [Number(v.id ?? v.variant_id), v.name ?? v.variant_name ?? v.nama]));
+      const dateSet = new Set();
+      const rows = [];
+      for (const item of list) {
+        const vid = Number(item.variant_id ?? item.id ?? 0);
+        const name = item.variant_name || item.nama || item.name || varMap.get(vid) || (vid ? `Varian #${vid}` : '');
+        const unit = item.unit || item.satuan || 'kg';
+        // Support array of {date, price} or map of date->price
+        const seriesMap = new Map();
+        const pricesArr = item.prices || item.data || item.series;
+        if (Array.isArray(pricesArr)) {
+          pricesArr.forEach(p => {
+            const d = p.date || p.tanggal;
+            const val = Number(p.price ?? p.harga ?? p.avg_price);
+            if (d && Number.isFinite(val) && val > 0) {
+              dateSet.add(String(d).slice(0, 10));
+              seriesMap.set(String(d).slice(0, 10), val);
+            }
+          });
+        } else {
+          const singlePrice = Number(item.price ?? item.harga ?? item.avg_price);
+          const singleDate = String(item.date || item.tanggal || new Date().toISOString().slice(0, 10)).slice(0, 10);
+          if (Number.isFinite(singlePrice) && singlePrice > 0) {
+            dateSet.add(singleDate);
+            seriesMap.set(singleDate, singlePrice);
+          }
+        }
+        if (name && seriesMap.size) rows.push({ variant_id: vid, name, unit, seriesMap });
+      }
+      const dates = Array.from(dateSet).sort();
+      const outRows = rows.map(r => ({
+        variant_id: r.variant_id,
+        name: r.name,
+        unit: r.unit,
+        series: dates.map(d => r.seriesMap.get(d) ?? null)
+      }));
+      return { dates, rows: outRows };
+    }
+
+    function renderHarian() {
+      renderHarianView();
+      if (state.sp2kpStatus === 'idle') ensureSp2kpLoaded();
+    }
+
+    function renderHarianView() {
+      const loadingEl = document.getElementById('harianLoading');
+      const emptyEl = document.getElementById('harianEmpty');
+      const contentEl = document.getElementById('harianContent');
+      if (!loadingEl || !emptyEl || !contentEl) return;
+
+      if (state.sp2kpStatus === 'idle' || state.sp2kpStatus === 'loading') {
+        loadingEl.classList.remove('hidden');
+        emptyEl.classList.add('hidden');
+        contentEl.classList.add('hidden');
+        return;
+      }
+
+      if (state.sp2kpStatus === 'error') {
+        loadingEl.classList.add('hidden');
+        emptyEl.classList.remove('hidden');
+        contentEl.classList.add('hidden');
+        document.getElementById('harianEmptyTitle').textContent = 'Data harga harian belum dapat dimuat';
+        document.getElementById('harianEmptyDesc').textContent = 'Layanan data SP2KP Kemendag RI sedang tidak dapat dijangkau saat ini. Silakan coba kembali beberapa saat lagi.';
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      // Ready state
+      loadingEl.classList.add('hidden');
+      emptyEl.classList.add('hidden');
+      contentEl.classList.remove('hidden');
+
+      const subtitle = document.getElementById('harianSubtitle');
+      const updatedTxt = state.sp2kpLastUpdated
+        ? `Diperbarui ${state.sp2kpLastUpdated.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit' })} WIB`
+        : '';
+      subtitle.textContent = `Sumber: SP2KP Kemendag RI · ${state.sp2kpRows.length} dari ${MONITORED_VARIANTS.length} komoditas terpantau · ${updatedTxt}`;
 
       document.querySelectorAll('.ews-filter-btn').forEach(btn => {
         const active = btn.dataset.ews === state.dailyEws;
@@ -1344,135 +1645,170 @@
         }`;
       });
 
-      const idx = state.dailyDateIdx;
-      const prevIdx = Math.max(0, idx - 1);
+      const chartWrap = document.getElementById('dailyChartWrap');
+      const noticeBox = document.getElementById('dailyNoticeBox');
+      const dateSel = document.getElementById('dailyDateSelect');
       const q = state.dailySearch.trim().toLowerCase();
 
-      const computed = SAMPLE_COMMODITIES.map(c => {
-        const cur = c.series[idx];
-        const prev = c.series[prevIdx];
-        const pct = prev > 0 ? ((cur - prev) / prev) * 100 : 0;
-        const ews = getEws(pct);
-        return { ...c, cur, prev, pct, ews };
+      if (!state.sp2kpDailyAvailable) {
+        chartWrap.classList.add('hidden');
+        dateSel.classList.add('hidden');
+        noticeBox.classList.remove('hidden');
+        noticeBox.textContent = 'Rincian harga harian sementara belum tersedia dari layanan SP2KP Kemendag RI. Daftar varian komoditas aktif ditampilkan di bawah; silakan coba kembali beberapa saat lagi.';
+        let vList = state.sp2kpVariants.slice();
+        if (q) vList = vList.filter(v => String(v.name ?? v.variant_name ?? v.nama ?? '').toLowerCase().includes(q));
+        document.getElementById('dailyTableBody').innerHTML = vList.slice(0, 60).map(v => {
+          const vname = v.name ?? v.variant_name ?? v.nama ?? '—';
+          const vid = v.id ?? v.variant_id ?? '—';
+          return `<tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
+            <td class="py-2.5 px-2 font-semibold">${vname} <span class="text-[11px] font-normal text-slate-400">#${vid}</span></td>
+            <td class="py-2.5 px-2 text-right text-slate-400">—</td>
+            <td class="py-2.5 px-2 text-right text-slate-400">—</td>
+            <td class="py-2.5 px-2 text-right text-slate-400">—</td>
+            <td class="py-2.5 px-2 text-center text-[11px] text-slate-400">Menunggu harga</td>
+          </tr>`;
+        }).join('') || '<tr><td colspan="5" class="py-6 text-center text-slate-400">Tidak ada komoditas yang cocok.</td></tr>';
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      // Daily prices available
+      noticeBox.classList.add('hidden');
+      dateSel.classList.remove('hidden');
+      dateSel.innerHTML = state.sp2kpDates.map((d, i) => `<option value="${i}">${d}</option>`).join('');
+      dateSel.value = String(state.dailyDateIdx);
+
+      const idx = state.dailyDateIdx;
+      const prevIdx = Math.max(0, idx - 1);
+      const computed = state.sp2kpRows.map(r => {
+        const cur = r.series[idx];
+        const prev = r.series[prevIdx];
+        const pct = (cur !== null && prev !== null && prev > 0) ? ((cur - prev) / prev) * 100 : null;
+        const ews = pct !== null ? getEws(pct) : null;
+        return { ...r, cur, prev, pct, ews };
       });
 
       const filtered = computed.filter(c => {
         if (q && !c.name.toLowerCase().includes(q)) return false;
-        if (state.dailyEws !== 'all' && c.ews.key !== state.dailyEws) return false;
+        if (state.dailyEws !== 'all' && (!c.ews || c.ews.key !== state.dailyEws)) return false;
         return true;
+      }).sort((a, b) => {
+        if (a.pct === null && b.pct === null) return a.name.localeCompare(b.name);
+        if (a.pct === null) return 1;
+        if (b.pct === null) return -1;
+        if (b.pct !== a.pct) return b.pct - a.pct;
+        return a.name.localeCompare(b.name);
       });
 
       document.getElementById('dailyTableBody').innerHTML = filtered.map(c => `
         <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50 transition">
           <td class="py-2.5 px-2 font-semibold">${c.name} <span class="text-[11px] font-normal text-slate-400">/ ${c.unit}</span></td>
-          <td class="py-2.5 px-2 text-right tabular font-bold">${fmtRp(c.cur)}</td>
-          <td class="py-2.5 px-2 text-right tabular text-slate-500 dark:text-slate-400">${fmtRp(c.prev)}</td>
-          <td class="py-2.5 px-2 text-right tabular font-bold ${c.pct >= 3 ? 'text-rose-600 dark:text-rose-400' : c.pct >= 1 ? 'text-amber-600 dark:text-amber-400' : 'text-emerald-600 dark:text-emerald-400'}">${fmtSigned(c.pct)}</td>
-          <td class="py-2.5 px-2 text-center">
-            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${c.ews.cls}">
-              <span class="w-1.5 h-1.5 rounded-full ${c.ews.dot}"></span> ${c.ews.label}
-            </span>
-          </td>
+          <td class="py-2.5 px-2 text-right tabular font-bold">${c.cur !== null ? fmtRp(c.cur) : '—'}</td>
+          <td class="py-2.5 px-2 text-right tabular text-slate-500 dark:text-slate-400">${c.prev !== null ? fmtRp(c.prev) : '—'}</td>
+          <td class="py-2.5 px-2 text-right tabular font-bold ${c.pct === null ? 'text-slate-400' : c.pct >= 3 ? 'text-rose-600 dark:text-rose-400' : c.pct >= 1 ? 'text-amber-600 dark:text-amber-400' : 'text-emerald-600 dark:text-emerald-400'}">${c.pct !== null ? fmtSigned(c.pct) : '—'}</td>
+          <td class="py-2.5 px-2 text-center">${c.ews ? `<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${c.ews.cls}"><span class="w-1.5 h-1.5 rounded-full ${c.ews.dot}"></span> ${c.ews.label}</span>` : '<span class="text-slate-400">—</span>'}</td>
         </tr>`).join('') || '<tr><td colspan="5" class="py-6 text-center text-slate-400">Tidak ada komoditas yang cocok.</td></tr>';
 
-      // Trend Chart
-      const isDark = state.theme === 'dark';
-      const textColor = isDark ? '#cbd5e1' : '#334155';
-      const gridColor = isDark ? 'rgba(148,163,184,0.14)' : 'rgba(148,163,184,0.22)';
-      const ctx = document.getElementById('dailyChart');
-      if (dailyChart) dailyChart.destroy();
-      dailyChart = new Chart(ctx, {
-        type: 'line',
-        data: {
-          labels: SAMPLE_DATES.map(d => d.slice(5)),
-          datasets: [
-            {
-              label: 'Cabai Rawit Merah',
-              data: SAMPLE_COMMODITIES[0].series,
-              borderColor: '#e11d48',
-              backgroundColor: 'rgba(225,29,72,0.12)',
+      // Trend chart for first 2 series with >1 point
+      if (state.sp2kpDates.length > 1 && state.sp2kpRows.length) {
+        chartWrap.classList.remove('hidden');
+        const isDark = state.theme === 'dark';
+        const textColor = isDark ? '#cbd5e1' : '#334155';
+        const gridColor = isDark ? 'rgba(148,163,184,0.14)' : 'rgba(148,163,184,0.22)';
+        const palette = ['#059669', '#f59e0b', '#e11d48'];
+        const ctx = document.getElementById('dailyChart');
+        if (dailyChart) dailyChart.destroy();
+        dailyChart = new Chart(ctx, {
+          type: 'line',
+          data: {
+            labels: state.sp2kpDates.map(d => d.slice(5)),
+            datasets: state.sp2kpRows.slice(0, 3).map((r, i) => ({
+              label: r.name,
+              data: r.series,
+              borderColor: palette[i % palette.length],
+              backgroundColor: 'transparent',
               tension: 0.35,
-              fill: true,
               borderWidth: 2.5
-            },
-            {
-              label: 'Cabai Merah Keriting',
-              data: SAMPLE_COMMODITIES[1].series,
-              borderColor: '#f59e0b',
-              backgroundColor: 'rgba(245,158,11,0.08)',
-              tension: 0.35,
-              fill: true,
-              borderWidth: 2.5
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: 'index', intersect: false },
-          plugins: {
-            legend: { labels: { color: textColor, font: { size: 11, weight: '600' } } },
-            tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtRp(c.raw)}` } }
+            }))
           },
-          scales: {
-            x: { grid: { display: false }, ticks: { color: textColor } },
-            y: { grid: { color: gridColor }, ticks: { color: textColor, callback: v => `${(v / 1000).toFixed(0)}rb` } }
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            interaction: { mode: 'index', intersect: false },
+            plugins: {
+              legend: { labels: { color: textColor, font: { size: 11, weight: '600' } } },
+              tooltip: { callbacks: { label: c => `${c.dataset.label}: ${fmtRp(c.raw)}` } }
+            },
+            scales: {
+              x: { grid: { display: false }, ticks: { color: textColor } },
+              y: { grid: { color: gridColor }, ticks: { color: textColor, callback: v => `${(v / 1000).toFixed(0)}rb` } }
+            }
           }
-        }
-      });
+        });
+      } else {
+        chartWrap.classList.add('hidden');
+      }
+      if (window.lucide) lucide.createIcons();
     }
 
     function exportDailyCsv() {
+      if (!state.sp2kpDailyAvailable || !state.sp2kpRows.length) {
+        showToast('Data harga harian belum tersedia untuk diunduh.', 'info');
+        return;
+      }
       const idx = state.dailyDateIdx;
       const prevIdx = Math.max(0, idx - 1);
       const lines = ['Tanggal,Komoditas,Satuan,Harga_Rp,Harga_Sebelumnya_Rp,Perubahan_Persen,Status_EWS'];
-      SAMPLE_COMMODITIES.forEach(c => {
+      state.sp2kpRows.forEach(c => {
         const cur = c.series[idx];
         const prev = c.series[prevIdx];
-        const pct = prev > 0 ? ((cur - prev) / prev) * 100 : 0;
-        lines.push(`${SAMPLE_DATES[idx]},"${c.name}",${c.unit},${cur},${prev},${pct.toFixed(2)},${getEws(pct).label}`);
+        if (cur === null) return;
+        const pct = (prev !== null && prev > 0) ? ((cur - prev) / prev) * 100 : 0;
+        lines.push(`${state.sp2kpDates[idx]},"${c.name}",${c.unit},${cur},${prev ?? ''},${pct.toFixed(2)},${getEws(pct).label}`);
       });
       const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `simulasi_harga_harian_${SAMPLE_DATES[idx]}.csv`;
+      a.download = `harga_harian_sp2kp_${state.sp2kpDates[idx]}.csv`;
       document.body.appendChild(a);
       a.click();
       a.remove();
       URL.revokeObjectURL(url);
-      showToast('CSV simulasi berhasil diunduh.');
+      showToast('CSV harga harian berhasil diunduh.');
     }
 
     // =========================================================================
-    // 8. Render TAB 4: BULOG & HET (SIMULASI)
+    // 8. Render TAB 4: BULOG & HET (ACUAN HET ZONA 1 + HARGA LIVE SP2KP)
     // =========================================================================
     function renderBulog() {
       const grid = document.getElementById('hetGrid');
+      if (state.sp2kpStatus === 'idle') ensureSp2kpLoaded();
       grid.innerHTML = SAMPLE_HET.map(item => {
-        const dev = ((item.price - item.het) / item.het) * 100;
-        const ews = dev >= 5 ? getEws(3.5) : dev > 0 ? getEws(1.5) : getEws(0);
-        const ratio = Math.min(125, Math.max(40, (item.price / item.het) * 100));
-        const barW = Math.min(100, ratio);
-        const barColor = dev >= 5 ? 'bg-rose-500' : dev > 0 ? 'bg-amber-500' : 'bg-emerald-500';
+        const hasPrice = item.price !== null && Number.isFinite(item.price);
+        const dev = hasPrice ? ((item.price - item.het) / item.het) * 100 : null;
+        const ews = hasPrice ? (dev >= 5 ? getEws(3.5) : dev > 0 ? getEws(1.5) : getEws(0)) : null;
+        const barW = hasPrice ? Math.min(100, Math.max(20, (item.price / item.het) * 100)) : 0;
+        const barColor = !hasPrice ? 'bg-slate-200 dark:bg-slate-700' : dev >= 5 ? 'bg-rose-500' : dev > 0 ? 'bg-amber-500' : 'bg-emerald-500';
         return `<div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200/80 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-3">
           <div class="flex items-start justify-between gap-2">
             <div>
               <div class="font-bold text-sm">${item.name}</div>
               <div class="text-[11px] text-slate-500 dark:text-slate-400">${item.note}</div>
             </div>
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border shrink-0 ${ews.cls}">
-              <span class="w-1.5 h-1.5 rounded-full ${ews.dot}"></span> ${dev <= 0 ? 'Di bawah HET' : dev < 5 ? 'Sedikit di atas' : 'Di atas HET'}
-            </span>
+            ${hasPrice
+              ? `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold border shrink-0 ${ews.cls}"><span class="w-1.5 h-1.5 rounded-full ${ews.dot}"></span> ${dev <= 0 ? 'Di bawah HET' : dev < 5 ? 'Sedikit di atas' : 'Di atas HET'}</span>`
+              : `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border border-slate-200 dark:border-slate-700 shrink-0">${state.sp2kpStatus === 'loading' ? 'Memuat…' : 'Belum tersedia'}</span>`
+            }
           </div>
           <div class="flex items-end justify-between">
             <div>
-              <div class="text-[11px] text-slate-400">Harga Pasar (contoh)</div>
-              <div class="text-xl font-extrabold tabular">${fmtRp(item.price)} <span class="text-xs font-normal text-slate-400">/${item.unit}</span></div>
+              <div class="text-[11px] text-slate-400">Harga Pasar (SP2KP)</div>
+              <div class="text-xl font-extrabold tabular ${hasPrice ? '' : 'text-slate-400'}">${hasPrice ? fmtRp(item.price) : '—'} <span class="text-xs font-normal text-slate-400">/${item.unit}</span></div>
             </div>
             <div class="text-right">
-              <div class="text-[11px] text-slate-400">HET/HAP</div>
-              <div class="text-sm font-bold tabular text-slate-600 dark:text-slate-300">${fmtRp(item.het)}</div>
+              <div class="text-[11px] text-slate-400">HET Zona 1</div>
+              <div class="text-sm font-bold tabular text-slate-700 dark:text-slate-200">${fmtRp(item.het)}</div>
             </div>
           </div>
           <div class="space-y-1">
@@ -1481,7 +1817,7 @@
             </div>
             <div class="flex justify-between text-[11px] font-semibold tabular">
               <span class="text-slate-400">Deviasi vs HET</span>
-              <span class="${dev > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'}">${fmtSigned(dev)}</span>
+              <span class="${!hasPrice ? 'text-slate-400' : dev > 0 ? 'text-rose-600 dark:text-rose-400' : 'text-emerald-600 dark:text-emerald-400'}">${hasPrice ? fmtSigned(dev) : 'Menunggu data SP2KP'}</span>
             </div>
           </div>
         </div>`;
@@ -1604,7 +1940,7 @@
       syncSelectors();
       renderRingkasan();
       showToast('Data baru berhasil diterapkan ke dashboard & peta!');
-      switchTab('ringkasan');
+      if (!checkRouteFromUrl()) switchTab('ringkasan');
     }
 
     function downloadHetJson() {
@@ -1827,6 +2163,43 @@
         storage.set('phj_iph_unlocked', false);
         showToast('Peta & IPH dikunci kembali.', 'info');
         renderPetaGate();
+      });
+
+      // Admin Passcode Gate & Navigation
+      document.getElementById('adminGateForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const input = document.getElementById('adminPasscodeInput');
+        const errEl = document.getElementById('adminGateError');
+        const val = (input.value || '').trim();
+        const hashed = await sha256Hex(val);
+        if (hashed && hashed === ADMIN_PASSCODE_HASH) {
+          state.adminUnlocked = true;
+          storage.set('phj_admin_unlocked', true);
+          errEl.classList.add('hidden');
+          input.value = '';
+          showToast('Berhasil masuk Panel Admin.');
+          renderAdminGate();
+        } else {
+          errEl.classList.remove('hidden');
+          showToast('Passcode admin salah.', 'error');
+        }
+      });
+      document.getElementById('btnAdminLock').addEventListener('click', () => {
+        state.adminUnlocked = false;
+        storage.set('phj_admin_unlocked', false);
+        showToast('Keluar dari Panel Admin.', 'info');
+        renderAdminGate();
+      });
+      document.getElementById('btnAdminBackHome').addEventListener('click', () => {
+        if (window.location.hash) {
+          try { history.replaceState(null, '', window.location.pathname + window.location.search); } catch (e) {}
+        }
+        switchTab('ringkasan');
+      });
+      window.addEventListener('hashchange', () => {
+        if (!checkRouteFromUrl() && state.activeTab === 'upload') {
+          switchTab('ringkasan');
+        }
       });
 
       // Download het_bulog.json
