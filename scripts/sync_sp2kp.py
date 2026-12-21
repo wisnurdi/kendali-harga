@@ -62,7 +62,7 @@ def get_ews_status(pct_change: float) -> str:
 def parse_json_safely(resp: requests.Response, label: str):
     content_type = resp.headers.get("Content-Type", "-")
     try:
-        return parse_json_safely(resp, "export-variant-daily-json")
+        return resp.json()
     except ValueError:
         snippet = (resp.text or "").strip()[:500]
         print(
@@ -118,7 +118,7 @@ def fetch_daily_prices(
             file=sys.stderr,
         )
         resp.raise_for_status()
-    return resp.json()
+    return parse_json_safely(resp, "export-variant-daily-json")
 
 
 def main() -> int:
