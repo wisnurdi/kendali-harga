@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "zona": "Zona 1 / Nasional",
+    "sumber_acuan": "Referensi repo SIGMA (ipds3516/sigma): Kepka Bapanas No. 299 Tahun 2025 & Permendag No. 18/2024 - 43/2025",
+    "catatan": "Harga pasar adalah nilai simulasi hingga disinkronkan dengan API SP2KP Kemendag RI. Nilai HET Beras Medium mengikuti README.md SIGMA (Rp13.500/kg)."
+  },
+  "komoditas": [
+    {
+      "key_name": "premium",
+      "variant_id": 7,
+      "name": "Beras Premium",
+      "unit": "kg",
+      "het": 14900,
+      "het_source": "InitBulogCommodities.php & README.md SIGMA"
+    },
+    {
+      "key_name": "medium",
+      "variant_id": 6,
+      "name": "Beras Medium",
+      "unit": "kg",
+      "het": 13500,
+      "het_source": "README.md SIGMA (InitBulogCommodities.php mencantumkan 12500)"
+    },
+    {
+      "key_name": "sphp",
+      "variant_id": 8,
+      "name": "Beras SPHP Bulog",
+      "unit": "kg",
+      "het": 12500,
+      "het_source": "InitBulogCommodities.php & README.md SIGMA"
+    },
+    {
+      "key_name": "minyakita",
+      "variant_id": 47,
+      "name": "Minyakita",
+      "unit": "liter",
+      "het": 15700,
+      "het_source": "InitBulogCommodities.php & README.md SIGMA"
+    }
+  ]
+}
