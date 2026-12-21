@@ -1,0 +1,42 @@
+name: Sinkronisasi Harian Harga SP2KP
+
+on:
+  schedule:
+    # Berjalan otomatis setiap hari pukul 09:00 WIB (02:00 UTC)
+    - cron: '0 2 * * *'
+  # Tombol "Run workflow" manual untuk pengujian
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-sp2kp:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Ambil isi repositori
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instal library requests
+        run: pip install --quiet requests
+
+      - name: Jalankan skrip sinkronisasi SP2KP
+        run: python scripts/sync_sp2kp.py
+
+      - name: Simpan dan commit jika data berubah
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/harga_harian.json
+          if git diff --staged --quiet; then
+            echo "Tidak ada perubahan data hari ini."
+          else
+            git commit -m "chore(data): update harga harian SP2KP $(date -u +'%Y-%m-%d')"
+            git push
+          fi
