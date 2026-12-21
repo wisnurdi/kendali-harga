@@ -1,0 +1,3658 @@
+{
+  "periode": "M3 Desember 2026",
+  "updated_at": "2026-12-21T08:40:37.680Z",
+  "het_bulog": {
+    "meta": {
+      "zona": "Zona 1 / Nasional",
+      "sumber_acuan": "Referensi repo SIGMA (ipds3516/sigma): Kepka Bapanas No. 299 Tahun 2025 & Permendag No. 18/2024 - 43/2025",
+      "catatan": "Harga pasar adalah nilai simulasi hingga disinkronkan dengan API SP2KP Kemendag RI. Nilai HET Beras Medium mengikuti README.md SIGMA (Rp13.500/kg)."
+    },
+    "komoditas": [
+      {
+        "key_name": "premium",
+        "variant_id": 51,
+        "name": "Beras Premium",
+        "unit": "kg",
+        "het": 14900,
+        "keterangan": "SP2KP #51 · Acuan Zona 1 SIGMA"
+      },
+      {
+        "key_name": "medium",
+        "variant_id": 52,
+        "name": "Beras Medium",
+        "unit": "kg",
+        "het": 13500,
+        "keterangan": "SP2KP #52 · Acuan Zona 1 (Kepka Bapanas 299/2025)"
+      },
+      {
+        "key_name": "sphp",
+        "variant_id": 1,
+        "name": "Beras SPHP Bulog",
+        "unit": "kg",
+        "het": 12500,
+        "keterangan": "SP2KP #1 · Acuan Zona 1 SIGMA"
+      },
+      {
+        "key_name": "minyakita",
+        "variant_id": 18,
+        "name": "Minyakita",
+        "unit": "lt",
+        "het": 15700,
+        "keterangan": "SP2KP #18 · Acuan Zona 1 SIGMA"
+      }
+    ]
+  },
+  "kako_360": [
+    {
+      "code": "5101",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "BALI",
+      "name": "KAB. JEMBRANA",
+      "iph": 4.35,
+      "andil": "DAGING SAPI(1.4618), CABAI RAWIT(0.7647), DAGING AYAM RAS(0.5882)",
+      "rankNas": 1
+    },
+    {
+      "code": "3518",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. NGANJUK",
+      "iph": 4.33,
+      "andil": "CABAI RAWIT(1.1862), DAGING AYAM RAS(0.9278), TELUR AYAM RAS(0.5652)",
+      "rankNas": 2,
+      "rankJawa": 1
+    },
+    {
+      "code": "7103",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. KEPULAUAN SANGIHE",
+      "iph": 3.62,
+      "andil": "CABAI RAWIT(1.7526), CABAI MERAH(1.121), DAGING AYAM RAS(0.234)",
+      "rankNas": 3
+    },
+    {
+      "code": "3328",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. TEGAL",
+      "iph": 3.49,
+      "andil": "CABAI MERAH(1.1348), TELUR AYAM RAS(0.5021), DAGING AYAM RAS(0.4852)",
+      "rankNas": 4,
+      "rankJawa": 2,
+      "rankJateng": 1
+    },
+    {
+      "code": "8207",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. PULAU MOROTAI",
+      "iph": 3.2,
+      "andil": "CABAI MERAH(1.014), BERAS(0.9725), CABAI RAWIT(0.5718)",
+      "rankNas": 5
+    },
+    {
+      "code": "3515",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. SIDOARJO",
+      "iph": 3.13,
+      "andil": "CABAI RAWIT(0.8299), TELUR AYAM RAS(0.5809), DAGING SAPI(0.5599)",
+      "rankNas": 6,
+      "rankJawa": 3
+    },
+    {
+      "code": "9205",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT DAYA",
+      "name": "KAB. TAMBRAUW",
+      "iph": 3.12,
+      "andil": "CABAI RAWIT(2.774), BAWANG MERAH(0.3492), BERAS(0)",
+      "rankNas": 7
+    },
+    {
+      "code": "3279",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KOTA BANJAR",
+      "iph": 3.03,
+      "andil": "DAGING AYAM RAS(1.6786), TELUR AYAM RAS(0.6182), CABAI RAWIT(0.3255)",
+      "rankNas": 8,
+      "rankJawa": 4
+    },
+    {
+      "code": "3212",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. INDRAMAYU",
+      "iph": 2.92,
+      "andil": "CABAI RAWIT(0.875), CABAI MERAH(0.4906), DAGING AYAM RAS(0.4509)",
+      "rankNas": 9,
+      "rankJawa": 5
+    },
+    {
+      "code": "3314",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. SRAGEN",
+      "iph": 2.92,
+      "andil": "CABAI RAWIT(0.7371), CABAI MERAH(0.7091), TELUR AYAM RAS(0.6868)",
+      "rankNas": 10,
+      "rankJawa": 6,
+      "rankJateng": 2
+    },
+    {
+      "code": "5104",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "BALI",
+      "name": "KAB. GIANYAR",
+      "iph": 2.87,
+      "andil": "DAGING SAPI(0.8949), TAHU MENTAH(0.5538), CABAI RAWIT(0.5263)",
+      "rankNas": 11
+    },
+    {
+      "code": "3208",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. KUNINGAN",
+      "iph": 2.78,
+      "andil": "DAGING AYAM RAS(1.2945), TELUR AYAM RAS(0.4929), CABAI MERAH(0.2739)",
+      "rankNas": 12,
+      "rankJawa": 7
+    },
+    {
+      "code": "5208",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. LOMBOK UTARA",
+      "iph": 2.78,
+      "andil": "CABAI RAWIT(0.9708), BERAS(0.9311), DAGING AYAM RAS(0.3478)",
+      "rankNas": 13
+    },
+    {
+      "code": "3512",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. SITUBONDO",
+      "iph": 2.74,
+      "andil": "DAGING SAPI(0.8429), CABAI RAWIT(0.666), CABAI MERAH(0.3932)",
+      "rankNas": 14,
+      "rankJawa": 8
+    },
+    {
+      "code": "7173",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KOTA TOMOHON",
+      "iph": 2.65,
+      "andil": "CABAI RAWIT(1.8282), CABAI MERAH(0.8692), BAWANG MERAH(0.0807)",
+      "rankNas": 15
+    },
+    {
+      "code": "7107",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. BOLAANG MONGONDOW UTARA",
+      "iph": 2.64,
+      "andil": "CABAI RAWIT(1.8089), BAWANG MERAH(0.4398), CABAI MERAH(0.3297)",
+      "rankNas": 16
+    },
+    {
+      "code": "3214",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. PURWAKARTA",
+      "iph": 2.6,
+      "andil": "DAGING AYAM RAS(0.824), TELUR AYAM RAS(0.568), CABAI MERAH(0.4296)",
+      "rankNas": 17,
+      "rankJawa": 9
+    },
+    {
+      "code": "1905",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN BANGKA BELITUNG",
+      "name": "KAB. BANGKA SELATAN",
+      "iph": 2.59,
+      "andil": "CABAI MERAH(1.0195), MIE KERING INSTANT(0.5687), CABAI RAWIT(0.4394)",
+      "rankNas": 18
+    },
+    {
+      "code": "3303",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. PURBALINGGA",
+      "iph": 2.56,
+      "andil": "CABAI MERAH(0.6235), CABAI RAWIT(0.5513), TELUR AYAM RAS(0.5264)",
+      "rankNas": 19,
+      "rankJawa": 10,
+      "rankJateng": 3
+    },
+    {
+      "code": "3401",
+      "pulau": "Jawa",
+      "prov": "DI YOGYAKARTA",
+      "name": "KAB. KULON PROGO",
+      "iph": 2.56,
+      "andil": "DAGING AYAM RAS(0.7228), TELUR AYAM RAS(0.6423), CABAI MERAH(0.5416)",
+      "rankNas": 20,
+      "rankJawa": 11
+    },
+    {
+      "code": "9502",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA SELATAN",
+      "name": "KAB. BOVEN DIGOEL",
+      "iph": 2.56,
+      "andil": "CABAI MERAH(1.5621), CABAI RAWIT(0.6223), BERAS(0.2012)",
+      "rankNas": 21
+    },
+    {
+      "code": "7101",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. BOLAANG MONGONDOW",
+      "iph": 2.52,
+      "andil": "CABAI RAWIT(3.2194), BERAS(0.192), GULA PASIR(0.162)",
+      "rankNas": 22
+    },
+    {
+      "code": "3306",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. PURWOREJO",
+      "iph": 2.51,
+      "andil": "CABAI MERAH(0.8884), TELUR AYAM RAS(0.6233), CABAI RAWIT(0.4733)",
+      "rankNas": 23,
+      "rankJawa": 12,
+      "rankJateng": 4
+    },
+    {
+      "code": "3310",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. KLATEN",
+      "iph": 2.51,
+      "andil": "CABAI RAWIT(0.6611), TELUR AYAM RAS(0.5068), CABAI MERAH(0.3996)",
+      "rankNas": 24,
+      "rankJawa": 13,
+      "rankJateng": 5
+    },
+    {
+      "code": "3215",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. KARAWANG",
+      "iph": 2.48,
+      "andil": "DAGING SAPI(0.7035), TELUR AYAM RAS(0.4869), CABAI MERAH(0.3857)",
+      "rankNas": 25,
+      "rankJawa": 14
+    },
+    {
+      "code": "3506",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. KEDIRI",
+      "iph": 2.45,
+      "andil": "DAGING SAPI(1.0279), TELUR AYAM RAS(0.4699), CABAI RAWIT(0.433)",
+      "rankNas": 26,
+      "rankJawa": 15
+    },
+    {
+      "code": "3277",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KOTA CIMAHI",
+      "iph": 2.43,
+      "andil": "DAGING AYAM RAS(0.8671), CABAI MERAH(0.5347), TELUR AYAM RAS(0.4096)",
+      "rankNas": 27,
+      "rankJawa": 16
+    },
+    {
+      "code": "3524",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. LAMONGAN",
+      "iph": 2.41,
+      "andil": "CABAI RAWIT(0.9458), TELUR AYAM RAS(0.5856), DAGING AYAM RAS(0.4055)",
+      "rankNas": 28,
+      "rankJawa": 17
+    },
+    {
+      "code": "7505",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "GORONTALO",
+      "name": "KAB. GORONTALO UTARA",
+      "iph": 2.34,
+      "andil": "CABAI RAWIT(1.276), CABAI MERAH(0.8848), GULA PASIR(0.1492)",
+      "rankNas": 29
+    },
+    {
+      "code": "1606",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. MUSI BANYUASIN",
+      "iph": 2.33,
+      "andil": "PISANG(0.8123), TELUR AYAM RAS(0.4315), DAGING AYAM RAS(0.4269)",
+      "rankNas": 30
+    },
+    {
+      "code": "6213",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. MURUNG RAYA",
+      "iph": 2.3,
+      "andil": "DAGING SAPI(0.7199), BAWANG PUTIH(0.3991), BAWANG MERAH(0.3729)",
+      "rankNas": 31
+    },
+    {
+      "code": "1504",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. BATANGHARI",
+      "iph": 2.28,
+      "andil": "CABAI MERAH(1.4638), DAGING AYAM RAS(0.9141), MIE KERING INSTANT(0.1835)",
+      "rankNas": 32
+    },
+    {
+      "code": "1507",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. TANJUNG JABUNG BARAT",
+      "iph": 2.28,
+      "andil": "CABAI MERAH(0.7969), BERAS(0.7141), DAGING AYAM RAS(0.507)",
+      "rankNas": 33
+    },
+    {
+      "code": "6372",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KOTA BANJARBARU",
+      "iph": 2.28,
+      "andil": "DAGING SAPI(0.5649), DAGING AYAM RAS(0.5597), MIE KERING INSTANT(0.3864)",
+      "rankNas": 34
+    },
+    {
+      "code": "7172",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KOTA BITUNG",
+      "iph": 2.27,
+      "andil": "CABAI RAWIT(1.1463), CABAI MERAH(0.6697), DAGING AYAM RAS(0.1636)",
+      "rankNas": 35
+    },
+    {
+      "code": "1806",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. LAMPUNG UTARA",
+      "iph": 2.22,
+      "andil": "CABAI MERAH(0.7057), PISANG(0.4125), BERAS(0.2465)",
+      "rankNas": 36
+    },
+    {
+      "code": "8108",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. MALUKU BARAT DAYA",
+      "iph": 2.2,
+      "andil": "DAGING AYAM RAS(1.7992), CABAI MERAH(0.3847), BAWANG PUTIH(0.1097)",
+      "rankNas": 37
+    },
+    {
+      "code": "3402",
+      "pulau": "Jawa",
+      "prov": "DI YOGYAKARTA",
+      "name": "KAB. BANTUL",
+      "iph": 2.19,
+      "andil": "TELUR AYAM RAS(0.7349), CABAI MERAH(0.6029), CABAI RAWIT(0.4424)",
+      "rankNas": 38,
+      "rankJawa": 18
+    },
+    {
+      "code": "9426",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. WAROPEN",
+      "iph": 2.15,
+      "andil": "CABAI RAWIT(1.2245), CABAI MERAH(0.5978), BERAS(0.4292)",
+      "rankNas": 39
+    },
+    {
+      "code": "3205",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. GARUT",
+      "iph": 2.13,
+      "andil": "DAGING AYAM RAS(0.7925), CABAI MERAH(0.6731), TELUR AYAM RAS(0.5658)",
+      "rankNas": 40,
+      "rankJawa": 19
+    },
+    {
+      "code": "3505",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. BLITAR",
+      "iph": 2.08,
+      "andil": "DAGING AYAM RAS(0.6325), CABAI RAWIT(0.6158), BAWANG MERAH(0.3868)",
+      "rankNas": 41,
+      "rankJawa": 20
+    },
+    {
+      "code": "3311",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. SUKOHARJO",
+      "iph": 2.06,
+      "andil": "TELUR AYAM RAS(0.5551), DAGING AYAM RAS(0.4525), CABAI MERAH(0.414)",
+      "rankNas": 42,
+      "rankJawa": 21,
+      "rankJateng": 6
+    },
+    {
+      "code": "1204",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. TAPANULI TENGAH",
+      "iph": 2.04,
+      "andil": "BERAS(0.7446), DAGING AYAM RAS(0.4199), MIE KERING INSTANT(0.3671)",
+      "rankNas": 43
+    },
+    {
+      "code": "3507",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. MALANG",
+      "iph": 2.04,
+      "andil": "DAGING AYAM RAS(0.5704), CABAI RAWIT(0.3848), TELUR AYAM RAS(0.3349)",
+      "rankNas": 44,
+      "rankJawa": 22
+    },
+    {
+      "code": "3503",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. TRENGGALEK",
+      "iph": 2.02,
+      "andil": "CABAI RAWIT(1.1995), TELUR AYAM RAS(0.5642), CABAI MERAH(0.4487)",
+      "rankNas": 45,
+      "rankJawa": 23
+    },
+    {
+      "code": "1609",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. OGAN KOMERING ULU TIMUR",
+      "iph": 2.01,
+      "andil": "CABAI MERAH(0.8114), DAGING AYAM RAS(0.2916), TELUR AYAM RAS(0.2538)",
+      "rankNas": 46
+    },
+    {
+      "code": "1807",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. WAY KANAN",
+      "iph": 1.98,
+      "andil": "DAGING SAPI(0.4524), DAGING AYAM RAS(0.4138), CABAI RAWIT(0.2398)",
+      "rankNas": 47
+    },
+    {
+      "code": "3514",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. PASURUAN",
+      "iph": 1.94,
+      "andil": "TELUR AYAM RAS(0.575), CABAI RAWIT(0.4461), DAGING SAPI(0.3619)",
+      "rankNas": 48,
+      "rankJawa": 24
+    },
+    {
+      "code": "3576",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KOTA MOJOKERTO",
+      "iph": 1.94,
+      "andil": "DAGING AYAM RAS(0.7897), TELUR AYAM RAS(0.5561), CABAI RAWIT(0.4171)",
+      "rankNas": 49,
+      "rankJawa": 25
+    },
+    {
+      "code": "1904",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN BANGKA BELITUNG",
+      "name": "KAB. BANGKA TENGAH",
+      "iph": 1.93,
+      "andil": "DAGING AYAM RAS(0.5964), CABAI RAWIT(0.3928), CABAI MERAH(0.3256)",
+      "rankNas": 50
+    },
+    {
+      "code": "1374",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KOTA PADANG PANJANG",
+      "iph": 1.91,
+      "andil": "CABAI MERAH(0.808), DAGING AYAM RAS(0.5555), BAWANG MERAH(0.2301)",
+      "rankNas": 51
+    },
+    {
+      "code": "5201",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. LOMBOK BARAT",
+      "iph": 1.84,
+      "andil": "CABAI RAWIT(1.2259), CABAI MERAH(0.7124), BAWANG MERAH(0.1704)",
+      "rankNas": 52
+    },
+    {
+      "code": "3516",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. MOJOKERTO",
+      "iph": 1.81,
+      "andil": "CABAI RAWIT(0.7374), CABAI MERAH(0.3945), TELUR AYAM RAS(0.2687)",
+      "rankNas": 53,
+      "rankJawa": 26
+    },
+    {
+      "code": "9103",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. TELUK WONDAMA",
+      "iph": 1.77,
+      "andil": "MINYAK GORENG(0.7856), TELUR AYAM RAS(0.4243), CABAI MERAH(0.2191)",
+      "rankNas": 54
+    },
+    {
+      "code": "1272",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KOTA TANJUNG BALAI",
+      "iph": 1.76,
+      "andil": "TAHU MENTAH(0.6858), DAGING AYAM RAS(0.5137), TEMPE(0.254)",
+      "rankNas": 55
+    },
+    {
+      "code": "6474",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KOTA BONTANG",
+      "iph": 1.74,
+      "andil": "DAGING AYAM RAS(0.9179), CABAI RAWIT(0.7318), BAWANG MERAH(0.273)",
+      "rankNas": 56
+    },
+    {
+      "code": "3309",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. BOYOLALI",
+      "iph": 1.73,
+      "andil": "TELUR AYAM RAS(0.4115), DAGING AYAM RAS(0.4049), CABAI RAWIT(0.3528)",
+      "rankNas": 57,
+      "rankJawa": 27,
+      "rankJateng": 7
+    },
+    {
+      "code": "3404",
+      "pulau": "Jawa",
+      "prov": "DI YOGYAKARTA",
+      "name": "KAB. SLEMAN",
+      "iph": 1.73,
+      "andil": "TELUR AYAM RAS(0.7911), DAGING AYAM RAS(0.5401), CABAI RAWIT(0.4585)",
+      "rankNas": 58,
+      "rankJawa": 28
+    },
+    {
+      "code": "7504",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "GORONTALO",
+      "name": "KAB. BONE BOLANGO",
+      "iph": 1.7,
+      "andil": "CABAI RAWIT(1.8181), BAWANG MERAH(0.094), BAWANG PUTIH(0.0196)",
+      "rankNas": 59
+    },
+    {
+      "code": "1901",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN BANGKA BELITUNG",
+      "name": "KAB. BANGKA",
+      "iph": 1.69,
+      "andil": "DAGING AYAM RAS(0.9663), CABAI MERAH(0.3282), CABAI RAWIT(0.182)",
+      "rankNas": 60
+    },
+    {
+      "code": "1208",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. ASAHAN",
+      "iph": 1.68,
+      "andil": "PISANG(0.5175), DAGING AYAM RAS(0.4602), BERAS(0.2441)",
+      "rankNas": 61
+    },
+    {
+      "code": "6210",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. PULANG PISAU",
+      "iph": 1.68,
+      "andil": "DAGING AYAM RAS(0.791), TAHU MENTAH(0.7846), BAWANG MERAH(0.1245)",
+      "rankNas": 62
+    },
+    {
+      "code": "5202",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. LOMBOK TENGAH",
+      "iph": 1.65,
+      "andil": "CABAI RAWIT(1.1228), BERAS(0.6186), JERUK(0.3559)",
+      "rankNas": 63
+    },
+    {
+      "code": "3324",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. KENDAL",
+      "iph": 1.61,
+      "andil": "TELUR AYAM RAS(0.4639), CABAI MERAH(0.4413), CABAI RAWIT(0.3201)",
+      "rankNas": 64,
+      "rankJawa": 29,
+      "rankJateng": 8
+    },
+    {
+      "code": "1505",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. MUARO JAMBI",
+      "iph": 1.6,
+      "andil": "BERAS(1.5333), CABAI MERAH(0.7332), BAWANG MERAH(0.1305)",
+      "rankNas": 65
+    },
+    {
+      "code": "3209",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. CIREBON",
+      "iph": 1.6,
+      "andil": "TELUR AYAM RAS(0.4267), CABAI MERAH(0.4134), DAGING AYAM RAS(0.4065)",
+      "rankNas": 66,
+      "rankJawa": 30
+    },
+    {
+      "code": "1407",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. ROKAN HULU",
+      "iph": 1.56,
+      "andil": "CABAI MERAH(0.4826), TAHU MENTAH(0.4576), DAGING AYAM RAS(0.3918)",
+      "rankNas": 67
+    },
+    {
+      "code": "3216",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. BEKASI",
+      "iph": 1.56,
+      "andil": "CABAI MERAH(0.4389), CABAI RAWIT(0.3346), TAHU MENTAH(0.3021)",
+      "rankNas": 68,
+      "rankJawa": 31
+    },
+    {
+      "code": "3313",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. KARANGANYAR",
+      "iph": 1.53,
+      "andil": "TELUR AYAM RAS(0.5851), CABAI RAWIT(0.4349), CABAI MERAH(0.2905)",
+      "rankNas": 69,
+      "rankJawa": 32,
+      "rankJateng": 9
+    },
+    {
+      "code": "3203",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. CIANJUR",
+      "iph": 1.51,
+      "andil": "CABAI RAWIT(0.3687), TELUR AYAM RAS(0.3166), BERAS(0.2778)",
+      "rankNas": 70,
+      "rankJawa": 33
+    },
+    {
+      "code": "6201",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. KOTAWARINGIN BARAT",
+      "iph": 1.5,
+      "andil": "DAGING AYAM RAS(0.3266), CABAI MERAH(0.2895), BAWANG MERAH(0.2503)",
+      "rankNas": 71
+    },
+    {
+      "code": "3523",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. TUBAN",
+      "iph": 1.49,
+      "andil": "CABAI RAWIT(0.4075), CABAI MERAH(0.3872), TELUR AYAM RAS(0.3066)",
+      "rankNas": 72,
+      "rankJawa": 34
+    },
+    {
+      "code": "3201",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. BOGOR",
+      "iph": 1.47,
+      "andil": "TELUR AYAM RAS(0.39), TEMPE(0.3319), CABAI RAWIT(0.3286)",
+      "rankNas": 73,
+      "rankJawa": 35
+    },
+    {
+      "code": "3373",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KOTA SALATIGA",
+      "iph": 1.47,
+      "andil": "BERAS(0.3256), MIE KERING INSTANT(0.3144), TELUR AYAM RAS(0.2136)",
+      "rankNas": 74,
+      "rankJawa": 36,
+      "rankJateng": 10
+    },
+    {
+      "code": "5321",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. MALAKA",
+      "iph": 1.47,
+      "andil": "BERAS(1.408), CABAI MERAH(0.0871), BAWANG MERAH(0.0782)",
+      "rankNas": 75
+    },
+    {
+      "code": "3218",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. PANGANDARAN",
+      "iph": 1.43,
+      "andil": "TELUR AYAM RAS(0.4033), CABAI RAWIT(0.3167), BERAS(0.2841)",
+      "rankNas": 76,
+      "rankJawa": 37
+    },
+    {
+      "code": "1214",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. NIAS SELATAN",
+      "iph": 1.41,
+      "andil": "DAGING AYAM RAS(0.5524), BAWANG MERAH(0.3662), CABAI MERAH(0.2861)",
+      "rankNas": 77
+    },
+    {
+      "code": "3604",
+      "pulau": "Jawa",
+      "prov": "BANTEN",
+      "name": "KAB. SERANG",
+      "iph": 1.4,
+      "andil": "CABAI RAWIT(0.457), BERAS(0.3299), CABAI MERAH(0.1973)",
+      "rankNas": 78,
+      "rankJawa": 38
+    },
+    {
+      "code": "1409",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. ROKAN HILIR",
+      "iph": 1.39,
+      "andil": "CABAI MERAH(0.6845), DAGING AYAM RAS(0.2734), TEPUNG TERIGU(0.2007)",
+      "rankNas": 79
+    },
+    {
+      "code": "3329",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. BREBES",
+      "iph": 1.38,
+      "andil": "TELUR AYAM RAS(0.3945), DAGING AYAM RAS(0.3539), TEMPE(0.2318)",
+      "rankNas": 80,
+      "rankJawa": 39,
+      "rankJateng": 11
+    },
+    {
+      "code": "8105",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. KEPULAUAN ARU",
+      "iph": 1.38,
+      "andil": "BERAS(0.6926), CABAI RAWIT(0.5507), CABAI MERAH(0.0786)",
+      "rankNas": 81
+    },
+    {
+      "code": "9503",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA SELATAN",
+      "name": "KAB. MAPPI",
+      "iph": 1.38,
+      "andil": "TAHU MENTAH(0.2895), TEPUNG TERIGU(0.2563), CABAI RAWIT(0.1974)",
+      "rankNas": 82
+    },
+    {
+      "code": "1808",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. TULANG BAWANG",
+      "iph": 1.37,
+      "andil": "CABAI MERAH(1.1582), CABAI RAWIT(0.3675), TELUR AYAM RAS(0.1323)",
+      "rankNas": 83
+    },
+    {
+      "code": "3579",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KOTA BATU",
+      "iph": 1.37,
+      "andil": "DAGING SAPI(0.4125), CABAI RAWIT(0.3366), TELUR AYAM RAS(0.2698)",
+      "rankNas": 84,
+      "rankJawa": 40
+    },
+    {
+      "code": "3308",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. MAGELANG",
+      "iph": 1.35,
+      "andil": "CABAI RAWIT(0.7504), TELUR AYAM RAS(0.2387), CABAI MERAH(0.1961)",
+      "rankNas": 85,
+      "rankJawa": 41,
+      "rankJateng": 12
+    },
+    {
+      "code": "3674",
+      "pulau": "Jawa",
+      "prov": "BANTEN",
+      "name": "KOTA TANGERANG SELATAN",
+      "iph": 1.35,
+      "andil": "TELUR AYAM RAS(0.3897), CABAI RAWIT(0.3613), CABAI MERAH(0.3494)",
+      "rankNas": 86,
+      "rankJawa": 42
+    },
+    {
+      "code": "5203",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. LOMBOK TIMUR",
+      "iph": 1.35,
+      "andil": "CABAI RAWIT(1.086), DAGING SAPI(0.4412), CABAI MERAH(0.3181)",
+      "rankNas": 87
+    },
+    {
+      "code": "1205",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. TAPANULI UTARA",
+      "iph": 1.34,
+      "andil": "DAGING AYAM RAS(0.7093), BAWANG MERAH(0.3725), GULA PASIR(0.1328)",
+      "rankNas": 88
+    },
+    {
+      "code": "3375",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KOTA PEKALONGAN",
+      "iph": 1.34,
+      "andil": "CABAI MERAH(0.4104), DAGING AYAM RAS(0.3921), TELUR AYAM RAS(0.3293)",
+      "rankNas": 89,
+      "rankJawa": 43,
+      "rankJateng": 13
+    },
+    {
+      "code": "3526",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. BANGKALAN",
+      "iph": 1.34,
+      "andil": "CABAI RAWIT(0.5739), CABAI MERAH(0.4163), TELUR AYAM RAS(0.2749)",
+      "rankNas": 90,
+      "rankJawa": 44
+    },
+    {
+      "code": "7606",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI BARAT",
+      "name": "KAB. MAMUJU TENGAH",
+      "iph": 1.34,
+      "andil": "DAGING SAPI(0.7936), CABAI RAWIT(0.6071), DAGING AYAM RAS(0.1983)",
+      "rankNas": 91
+    },
+    {
+      "code": "5107",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "BALI",
+      "name": "KAB. KARANGASEM",
+      "iph": 1.32,
+      "andil": "CABAI RAWIT(0.8858), TEPUNG TERIGU(0.1431), PISANG(0.094)",
+      "rankNas": 92
+    },
+    {
+      "code": "7322",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. LUWU UTARA",
+      "iph": 1.31,
+      "andil": "CABAI RAWIT(1.8572), GULA PASIR(0.1019), TELUR AYAM RAS(0.0995)",
+      "rankNas": 93
+    },
+    {
+      "code": "3511",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. BONDOWOSO",
+      "iph": 1.3,
+      "andil": "CABAI RAWIT(0.386), DAGING AYAM RAS(0.383), TELUR AYAM RAS(0.2305)",
+      "rankNas": 94,
+      "rankJawa": 45
+    },
+    {
+      "code": "7411",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. KOLAKA TIMUR",
+      "iph": 1.27,
+      "andil": "CABAI RAWIT(1.2029), BAWANG MERAH(0.1753), UDANG BASAH(0.0401)",
+      "rankNas": 95
+    },
+    {
+      "code": "6304",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. BARITO KUALA",
+      "iph": 1.26,
+      "andil": "DAGING AYAM RAS(0.615), BAWANG MERAH(0.2887), TELUR AYAM RAS(0.2006)",
+      "rankNas": 96
+    },
+    {
+      "code": "7111",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. BOLAANG MONGONDOW TIMUR",
+      "iph": 1.26,
+      "andil": "CABAI RAWIT(1.0173), CABAI MERAH(0.3273), BAWANG MERAH(0.0972)",
+      "rankNas": 97
+    },
+    {
+      "code": "1402",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. INDRAGIRI HULU",
+      "iph": 1.25,
+      "andil": "CABAI MERAH(0.8953), BAWANG MERAH(0.4684), DAGING AYAM RAS(0.3013)",
+      "rankNas": 98
+    },
+    {
+      "code": "1405",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. SIAK",
+      "iph": 1.25,
+      "andil": "CABAI MERAH(0.9316), DAGING AYAM RAS(0.2952), TELUR AYAM RAS(0.1038)",
+      "rankNas": 99
+    },
+    {
+      "code": "2104",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN RIAU",
+      "name": "KAB. LINGGA",
+      "iph": 1.23,
+      "andil": "CABAI MERAH(0.6742), BERAS(0.3764), UDANG BASAH(0.226)",
+      "rankNas": 100
+    },
+    {
+      "code": "3371",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KOTA MAGELANG",
+      "iph": 1.23,
+      "andil": "TELUR AYAM RAS(0.3905), CABAI RAWIT(0.3735), CABAI MERAH(0.3392)",
+      "rankNas": 101,
+      "rankJawa": 46,
+      "rankJateng": 14
+    },
+    {
+      "code": "6401",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KAB. PASER",
+      "iph": 1.23,
+      "andil": "CABAI MERAH(0.5201), TAHU MENTAH(0.223), TEMPE(0.2049)",
+      "rankNas": 102
+    },
+    {
+      "code": "3527",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. SAMPANG",
+      "iph": 1.21,
+      "andil": "DAGING SAPI(0.3705), CABAI RAWIT(0.274), BAWANG MERAH(0.2102)",
+      "rankNas": 103,
+      "rankJawa": 47
+    },
+    {
+      "code": "3323",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. TEMANGGUNG",
+      "iph": 1.2,
+      "andil": "CABAI MERAH(0.5008), CABAI RAWIT(0.2319), BAWANG MERAH(0.1776)",
+      "rankNas": 104,
+      "rankJawa": 48,
+      "rankJateng": 15
+    },
+    {
+      "code": "6303",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. BANJAR",
+      "iph": 1.2,
+      "andil": "TELUR AYAM RAS(0.4868), DAGING AYAM RAS(0.3357), BAWANG MERAH(0.2938)",
+      "rankNas": 105
+    },
+    {
+      "code": "7310",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. BARRU",
+      "iph": 1.2,
+      "andil": "DAGING AYAM RAS(1.3244), CABAI RAWIT(0.0836), BAWANG MERAH(0.0702)",
+      "rankNas": 106
+    },
+    {
+      "code": "1109",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. PIDIE",
+      "iph": 1.19,
+      "andil": "CABAI MERAH(1.2515), BAWANG MERAH(0.4596), GULA PASIR(0.032)",
+      "rankNas": 107
+    },
+    {
+      "code": "3207",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. CIAMIS",
+      "iph": 1.19,
+      "andil": "MIE KERING INSTANT(0.5848), CABAI MERAH(0.4508), CABAI RAWIT(0.215)",
+      "rankNas": 108,
+      "rankJawa": 49
+    },
+    {
+      "code": "1202",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. MANDAILING NATAL",
+      "iph": 1.18,
+      "andil": "DAGING AYAM RAS(0.5542), BERAS(0.2571), JERUK(0.2011)",
+      "rankNas": 109
+    },
+    {
+      "code": "3211",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. SUMEDANG",
+      "iph": 1.17,
+      "andil": "TELUR AYAM RAS(0.3592), DAGING AYAM RAS(0.2517), TEMPE(0.1828)",
+      "rankNas": 110,
+      "rankJawa": 50
+    },
+    {
+      "code": "9204",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT DAYA",
+      "name": "KAB. MAYBRAT",
+      "iph": 1.16,
+      "andil": "BERAS(0.8261), CABAI MERAH(0.2042), CABAI RAWIT(0.1502)",
+      "rankNas": 111
+    },
+    {
+      "code": "1223",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. LABUHANBATU UTARA",
+      "iph": 1.15,
+      "andil": "DAGING AYAM RAS(0.4804), BAWANG MERAH(0.2874), BERAS(0.1831)",
+      "rankNas": 112
+    },
+    {
+      "code": "5105",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "BALI",
+      "name": "KAB. KLUNGKUNG",
+      "iph": 1.13,
+      "andil": "DAGING AYAM RAS(0.4738), CABAI RAWIT(0.458), BAWANG MERAH(0.3943)",
+      "rankNas": 113
+    },
+    {
+      "code": "5319",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. MANGGARAI TIMUR",
+      "iph": 1.09,
+      "andil": "DAGING SAPI(0.6574), CABAI RAWIT(0.2056), DAGING AYAM RAS(0.1491)",
+      "rankNas": 114
+    },
+    {
+      "code": "7102",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. MINAHASA",
+      "iph": 1.08,
+      "andil": "CABAI RAWIT(1.0187), BAWANG MERAH(0.2754), DAGING SAPI(0)",
+      "rankNas": 115
+    },
+    {
+      "code": "7605",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI BARAT",
+      "name": "KAB. PASANGKAYU",
+      "iph": 1.06,
+      "andil": "CABAI RAWIT(1.7586), TEMPE(0.3546), BAWANG PUTIH(0.1248)",
+      "rankNas": 116
+    },
+    {
+      "code": "1408",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. BENGKALIS",
+      "iph": 1.05,
+      "andil": "CABAI MERAH(0.7258), DAGING AYAM RAS(0.3783), DAGING SAPI(0.1844)",
+      "rankNas": 117
+    },
+    {
+      "code": "3321",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. DEMAK",
+      "iph": 1.05,
+      "andil": "DAGING SAPI(0.5948), TELUR AYAM RAS(0.2071), CABAI RAWIT(0.1306)",
+      "rankNas": 118,
+      "rankJawa": 51,
+      "rankJateng": 16
+    },
+    {
+      "code": "3520",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. MAGETAN",
+      "iph": 1.05,
+      "andil": "CABAI RAWIT(0.4741), TELUR AYAM RAS(0.3793), CABAI MERAH(0.3044)",
+      "rankNas": 119,
+      "rankJawa": 52
+    },
+    {
+      "code": "1209",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. SIMALUNGUN",
+      "iph": 1.04,
+      "andil": "DAGING SAPI(0.4218), JERUK(0.4015), DAGING AYAM RAS(0.2861)",
+      "rankNas": 120
+    },
+    {
+      "code": "7104",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. KEPULAUAN TALAUD",
+      "iph": 1.04,
+      "andil": "CABAI RAWIT(0.7142), CABAI MERAH(0.2433), JERUK(0.0619)",
+      "rankNas": 121
+    },
+    {
+      "code": "3501",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. PACITAN",
+      "iph": 1.03,
+      "andil": "CABAI RAWIT(0.6644), TELUR AYAM RAS(0.3861), CABAI MERAH(0.2072)",
+      "rankNas": 122,
+      "rankJawa": 53
+    },
+    {
+      "code": "3502",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. PONOROGO",
+      "iph": 1.03,
+      "andil": "CABAI RAWIT(0.6601), CABAI MERAH(0.1523), BAWANG MERAH(0.1324)",
+      "rankNas": 123,
+      "rankJawa": 54
+    },
+    {
+      "code": "1104",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH TENGGARA",
+      "iph": 1.01,
+      "andil": "CABAI MERAH(1.2043), MINYAK GORENG(0.1785), BAWANG MERAH(0.0059)",
+      "rankNas": 124
+    },
+    {
+      "code": "7318",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. TANA TORAJA",
+      "iph": 1.01,
+      "andil": "CABAI RAWIT(1.4094), MINYAK GORENG(0.5479), TEPUNG TERIGU(0.03)",
+      "rankNas": 125
+    },
+    {
+      "code": "7603",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI BARAT",
+      "name": "KAB. MAMASA",
+      "iph": 1,
+      "andil": "BERAS(0.9165), CABAI RAWIT(0.5127), DAGING AYAM RAS(0.2347)",
+      "rankNas": 126
+    },
+    {
+      "code": "1115",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. NAGAN RAYA",
+      "iph": 0.99,
+      "andil": "DAGING SAPI(1.0904), BAWANG MERAH(0.1773), TELUR AYAM RAS(0.0246)",
+      "rankNas": 127
+    },
+    {
+      "code": "3508",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. LUMAJANG",
+      "iph": 0.98,
+      "andil": "BAWANG MERAH(0.344), TELUR AYAM RAS(0.3163), DAGING SAPI(0.2654)",
+      "rankNas": 128,
+      "rankJawa": 55
+    },
+    {
+      "code": "7304",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. JENEPONTO",
+      "iph": 0.98,
+      "andil": "CABAI RAWIT(0.8339), UDANG BASAH(0.584), MIE KERING INSTANT(0.1813)",
+      "rankNas": 129
+    },
+    {
+      "code": "3304",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. BANJARNEGARA",
+      "iph": 0.97,
+      "andil": "CABAI RAWIT(0.4069), DAGING AYAM RAS(0.2454), TELUR AYAM RAS(0.2065)",
+      "rankNas": 130,
+      "rankJawa": 56,
+      "rankJateng": 17
+    },
+    {
+      "code": "7108",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. KEP. SIAU TAGULANDANG BIARO",
+      "iph": 0.96,
+      "andil": "CABAI RAWIT(0.9926), JERUK(0.2509), BERAS(0.2352)",
+      "rankNas": 131
+    },
+    {
+      "code": "1108",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH BESAR",
+      "iph": 0.95,
+      "andil": "CABAI MERAH(0.5559), PISANG(0.3152), BAWANG MERAH(0.2684)",
+      "rankNas": 132
+    },
+    {
+      "code": "1376",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KOTA PAYAKUMBUH",
+      "iph": 0.94,
+      "andil": "CABAI MERAH(1.097), BAWANG MERAH(0.114), BAWANG PUTIH(0)",
+      "rankNas": 133
+    },
+    {
+      "code": "1672",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KOTA PRABUMULIH",
+      "iph": 0.94,
+      "andil": "CABAI MERAH(0.4229), BERAS(0.2751), TELUR AYAM RAS(0.1615)",
+      "rankNas": 134
+    },
+    {
+      "code": "3519",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. MADIUN",
+      "iph": 0.94,
+      "andil": "CABAI RAWIT(0.6077), TELUR AYAM RAS(0.273), GULA PASIR(0.0658)",
+      "rankNas": 135,
+      "rankJawa": 57
+    },
+    {
+      "code": "3528",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. PAMEKASAN",
+      "iph": 0.93,
+      "andil": "CABAI RAWIT(0.445), TELUR AYAM RAS(0.3595), CABAI MERAH(0.2434)",
+      "rankNas": 136,
+      "rankJawa": 58
+    },
+    {
+      "code": "7415",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. BUTON SELATAN",
+      "iph": 0.93,
+      "andil": "DAGING AYAM RAS(0.3994), CABAI RAWIT(0.3121), BAWANG MERAH(0.2095)",
+      "rankNas": 137
+    },
+    {
+      "code": "9419",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. SARMI",
+      "iph": 0.93,
+      "andil": "CABAI MERAH(0.5459), CABAI RAWIT(0.3792), MINYAK GORENG(0)",
+      "rankNas": 138
+    },
+    {
+      "code": "1116",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH JAYA",
+      "iph": 0.91,
+      "andil": "BAWANG MERAH(0.4916), TEPUNG TERIGU(0.2908), CABAI MERAH(0.1299)",
+      "rankNas": 139
+    },
+    {
+      "code": "7405",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. KONAWE SELATAN",
+      "iph": 0.91,
+      "andil": "CABAI RAWIT(0.361), GULA PASIR(0.2797), CABAI MERAH(0.1809)",
+      "rankNas": 140
+    },
+    {
+      "code": "1608",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. OGAN KOMERING ULU SELATAN",
+      "iph": 0.9,
+      "andil": "DAGING AYAM RAS(0.6394), CABAI MERAH(0.2599), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 141
+    },
+    {
+      "code": "7303",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. BANTAENG",
+      "iph": 0.89,
+      "andil": "DAGING AYAM RAS(0.5869), CABAI RAWIT(0.3069), MIE KERING INSTANT(0.1746)",
+      "rankNas": 142
+    },
+    {
+      "code": "9602",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. DOGIYAI",
+      "iph": 0.89,
+      "andil": "MINYAK GORENG(0.4697), CABAI MERAH(0.3015), SUSU BUBUK(0.1186)",
+      "rankNas": 143
+    },
+    {
+      "code": "1508",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. TEBO",
+      "iph": 0.86,
+      "andil": "CABAI MERAH(0.4472), BAWANG MERAH(0.3883), DAGING AYAM RAS(0.1409)",
+      "rankNas": 144
+    },
+    {
+      "code": "3327",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. PEMALANG",
+      "iph": 0.85,
+      "andil": "TELUR AYAM RAS(0.3008), CABAI RAWIT(0.297), BAWANG MERAH(0.1263)",
+      "rankNas": 145,
+      "rankJawa": 59,
+      "rankJateng": 18
+    },
+    {
+      "code": "3572",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KOTA BLITAR",
+      "iph": 0.84,
+      "andil": "CABAI RAWIT(0.6918), BAWANG MERAH(0.2317), MINYAK GORENG(0.172)",
+      "rankNas": 146,
+      "rankJawa": 60
+    },
+    {
+      "code": "7501",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "GORONTALO",
+      "name": "KAB. BOALEMO",
+      "iph": 0.84,
+      "andil": "CABAI RAWIT(1.6495), PISANG(0.4649), TEPUNG TERIGU(0.2073)",
+      "rankNas": 147
+    },
+    {
+      "code": "7109",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. MINAHASA TENGGARA",
+      "iph": 0.82,
+      "andil": "CABAI RAWIT(0.9317), BAWANG MERAH(0.217), DAGING SAPI(0)",
+      "rankNas": 148
+    },
+    {
+      "code": "1506",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. TANJUNG JABUNG TIMUR",
+      "iph": 0.81,
+      "andil": "CABAI MERAH(0.36), BERAS(0.2522), UDANG BASAH(0.0778)",
+      "rankNas": 149
+    },
+    {
+      "code": "1801",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. LAMPUNG BARAT",
+      "iph": 0.8,
+      "andil": "DAGING SAPI(0.4923), BAWANG MERAH(0.1458), CABAI MERAH(0.1363)",
+      "rankNas": 150
+    },
+    {
+      "code": "3326",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. PEKALONGAN",
+      "iph": 0.8,
+      "andil": "TELUR AYAM RAS(0.4746), CABAI MERAH(0.1962), CABAI RAWIT(0.1846)",
+      "rankNas": 151,
+      "rankJawa": 61,
+      "rankJateng": 19
+    },
+    {
+      "code": "3575",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KOTA PASURUAN",
+      "iph": 0.8,
+      "andil": "CABAI MERAH(0.4501), CABAI RAWIT(0.299), DAGING AYAM RAS(0.2701)",
+      "rankNas": 152,
+      "rankJawa": 62
+    },
+    {
+      "code": "1809",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. PESAWARAN",
+      "iph": 0.79,
+      "andil": "CABAI MERAH(0.4409), BERAS(0.2602), BAWANG MERAH(0.2292)",
+      "rankNas": 153
+    },
+    {
+      "code": "3202",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. SUKABUMI",
+      "iph": 0.78,
+      "andil": "CABAI MERAH(0.4631), TELUR AYAM RAS(0.4006), CABAI RAWIT(0.0669)",
+      "rankNas": 154,
+      "rankJawa": 63
+    },
+    {
+      "code": "5314",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. ROTE NDAO",
+      "iph": 0.78,
+      "andil": "BERAS(0.553), MINYAK GORENG(0.1656), GULA PASIR(0.1547)",
+      "rankNas": 155
+    },
+    {
+      "code": "1611",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. EMPAT LAWANG",
+      "iph": 0.77,
+      "andil": "CABAI MERAH(1.0614), GULA PASIR(0), TEMPE(0)",
+      "rankNas": 156
+    },
+    {
+      "code": "3521",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. NGAWI",
+      "iph": 0.77,
+      "andil": "CABAI RAWIT(0.545), TELUR AYAM RAS(0.5171), DAGING SAPI(0.3284)",
+      "rankNas": 157,
+      "rankJawa": 64
+    },
+    {
+      "code": "8205",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. HALMAHERA UTARA",
+      "iph": 0.77,
+      "andil": "CABAI RAWIT(1.6026), TELUR AYAM RAS(0.2057), BAWANG PUTIH(0.0793)",
+      "rankNas": 158
+    },
+    {
+      "code": "1219",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. BATU BARA",
+      "iph": 0.76,
+      "andil": "DAGING AYAM RAS(0.5198), DAGING SAPI(0.1705), CABAI MERAH(0.0523)",
+      "rankNas": 159
+    },
+    {
+      "code": "5308",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. LEMBATA",
+      "iph": 0.76,
+      "andil": "CABAI MERAH(0.3942), CABAI RAWIT(0.2239), BAWANG MERAH(0.1573)",
+      "rankNas": 160
+    },
+    {
+      "code": "1220",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. PADANG LAWAS UTARA",
+      "iph": 0.75,
+      "andil": "CABAI MERAH(0.5869), CABAI RAWIT(0.2414), GULA PASIR(0.0684)",
+      "rankNas": 161
+    },
+    {
+      "code": "6306",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. HULU SUNGAI SELATAN",
+      "iph": 0.75,
+      "andil": "DAGING AYAM RAS(0.4854), BAWANG MERAH(0.2561), CABAI RAWIT(0.126)",
+      "rankNas": 162
+    },
+    {
+      "code": "1210",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. DAIRI",
+      "iph": 0.74,
+      "andil": "JERUK(0.3695), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0.2659), UDANG BASAH(0.259)",
+      "rankNas": 163
+    },
+    {
+      "code": "6403",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KAB. KUTAI KARTANEGARA",
+      "iph": 0.72,
+      "andil": "DAGING AYAM RAS(1.2281), CABAI RAWIT(0.5761), TELUR AYAM RAS(0.4415)",
+      "rankNas": 164
+    },
+    {
+      "code": "1612",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. PENUKAL ABAB LEMATANG ILIR",
+      "iph": 0.71,
+      "andil": "TELUR AYAM RAS(0.2648), BAWANG MERAH(0.2156), CABAI RAWIT(0.1642)",
+      "rankNas": 165
+    },
+    {
+      "code": "7410",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. KONAWE UTARA",
+      "iph": 0.71,
+      "andil": "CABAI RAWIT(0.433), UDANG BASAH(0.2933), MIE KERING INSTANT(0.1517)",
+      "rankNas": 166
+    },
+    {
+      "code": "1215",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. HUMBANG HASUNDUTAN",
+      "iph": 0.7,
+      "andil": "BAWANG MERAH(0.3869), DAGING AYAM RAS(0.3533), MIE KERING INSTANT(0.2537)",
+      "rankNas": 167
+    },
+    {
+      "code": "9403",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. JAYAPURA",
+      "iph": 0.7,
+      "andil": "PISANG(0.776), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0.6058), MINYAK GORENG(0.2958)",
+      "rankNas": 168
+    },
+    {
+      "code": "1701",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. BENGKULU SELATAN",
+      "iph": 0.68,
+      "andil": "CABAI MERAH(1.1215), BAWANG MERAH(0.0426), JERUK(0)",
+      "rankNas": 169
+    },
+    {
+      "code": "5205",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. DOMPU",
+      "iph": 0.67,
+      "andil": "BAWANG MERAH(0.3065), CABAI MERAH(0.1832), CABAI RAWIT(0.1146)",
+      "rankNas": 170
+    },
+    {
+      "code": "5207",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. SUMBAWA BARAT",
+      "iph": 0.67,
+      "andil": "CABAI RAWIT(0.4696), CABAI MERAH(0.1533), BERAS(0.1268)",
+      "rankNas": 171
+    },
+    {
+      "code": "6305",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. TAPIN",
+      "iph": 0.67,
+      "andil": "DAGING AYAM RAS(0.6736), GULA PASIR(0.1066), BAWANG MERAH(0.0878)",
+      "rankNas": 172
+    },
+    {
+      "code": "1173",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KOTA LANGSA",
+      "iph": 0.66,
+      "andil": "CABAI MERAH(0.3679), DAGING AYAM RAS(0.2258), BAWANG MERAH(0.1937)",
+      "rankNas": 173
+    },
+    {
+      "code": "1308",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. LIMA PULUH KOTA",
+      "iph": 0.66,
+      "andil": "DAGING AYAM RAS(0.6414), BAWANG MERAH(0.1481), TEPUNG TERIGU(0.0636)",
+      "rankNas": 174
+    },
+    {
+      "code": "9201",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT DAYA",
+      "name": "KAB. RAJA AMPAT",
+      "iph": 0.66,
+      "andil": "CABAI RAWIT(0.369), CABAI MERAH(0.2752), TELUR AYAM RAS(0.1002)",
+      "rankNas": 175
+    },
+    {
+      "code": "9707",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. YAHUKIMO",
+      "iph": 0.66,
+      "andil": "MINYAK GORENG(0.2597), CABAI MERAH(0.2219), CABAI RAWIT(0.1763)",
+      "rankNas": 176
+    },
+    {
+      "code": "1118",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. PIDIE JAYA",
+      "iph": 0.64,
+      "andil": "CABAI MERAH(0.2688), BAWANG MERAH(0.1965), UDANG BASAH(0.1631)",
+      "rankNas": 177
+    },
+    {
+      "code": "1112",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH BARAT DAYA",
+      "iph": 0.62,
+      "andil": "UDANG BASAH(0.5352), PISANG(0.0792), CABAI MERAH(0.0521)",
+      "rankNas": 178
+    },
+    {
+      "code": "1410",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. KEPULAUAN MERANTI",
+      "iph": 0.62,
+      "andil": "CABAI MERAH(0.7122), BERAS(0.2567), DAGING AYAM RAS(0.1328)",
+      "rankNas": 179
+    },
+    {
+      "code": "3316",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. BLORA",
+      "iph": 0.62,
+      "andil": "CABAI MERAH(0.3981), CABAI RAWIT(0.3014), BAWANG MERAH(0.1829)",
+      "rankNas": 180,
+      "rankJawa": 65,
+      "rankJateng": 20
+    },
+    {
+      "code": "8102",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. MALUKU TENGGARA",
+      "iph": 0.62,
+      "andil": "CABAI MERAH(0.3512), BERAS(0.2598), CABAI RAWIT(0.135)",
+      "rankNas": 181
+    },
+    {
+      "code": "1304",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. SIJUNJUNG",
+      "iph": 0.61,
+      "andil": "BAWANG MERAH(0.4734), CABAI MERAH(0.2165), DAGING AYAM RAS(0.1697)",
+      "rankNas": 182
+    },
+    {
+      "code": "1221",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. PADANG LAWAS",
+      "iph": 0.57,
+      "andil": "DAGING AYAM RAS(0.3341), BAWANG MERAH(0.1409), MIE KERING INSTANT(0.1401)",
+      "rankNas": 183
+    },
+    {
+      "code": "7305",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. TAKALAR",
+      "iph": 0.55,
+      "andil": "CABAI RAWIT(1.4422), DAGING SAPI(0), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0)",
+      "rankNas": 184
+    },
+    {
+      "code": "6503",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN UTARA",
+      "name": "KAB. TANA TIDUNG",
+      "iph": 0.54,
+      "andil": "DAGING AYAM RAS(0.4149), BERAS(0.1822), BAWANG MERAH(0.0966)",
+      "rankNas": 185
+    },
+    {
+      "code": "1206",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. TOBA",
+      "iph": 0.53,
+      "andil": "CABAI MERAH(0.2339), DAGING AYAM RAS(0.1984), BAWANG MERAH(0.0972)",
+      "rankNas": 186
+    },
+    {
+      "code": "1302",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. PESISIR SELATAN",
+      "iph": 0.53,
+      "andil": "CABAI MERAH(0.8873), BAWANG MERAH(0.3474), GULA PASIR(0.0079)",
+      "rankNas": 187
+    },
+    {
+      "code": "3217",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. BANDUNG BARAT",
+      "iph": 0.53,
+      "andil": "DAGING AYAM RAS(0.1924), TELUR AYAM RAS(0.1856), CABAI MERAH(0.064)",
+      "rankNas": 188,
+      "rankJawa": 66
+    },
+    {
+      "code": "1310",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. SOLOK SELATAN",
+      "iph": 0.52,
+      "andil": "CABAI MERAH(0.3884), TELUR AYAM RAS(0.0712), BAWANG MERAH(0.0396)",
+      "rankNas": 189
+    },
+    {
+      "code": "7402",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. MUNA",
+      "iph": 0.52,
+      "andil": "CABAI RAWIT(0.3576), TELUR AYAM RAS(0.1044), BAWANG MERAH(0.092)",
+      "rankNas": 190
+    },
+    {
+      "code": "1610",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. OGAN ILIR",
+      "iph": 0.5,
+      "andil": "BERAS(0.5956), CABAI MERAH(0.3168), TELUR AYAM RAS(0.2845)",
+      "rankNas": 191
+    },
+    {
+      "code": "1502",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. MERANGIN",
+      "iph": 0.49,
+      "andil": "CABAI MERAH(0.5169), DAGING AYAM RAS(0.0858), BAWANG PUTIH(0.0089)",
+      "rankNas": 192
+    },
+    {
+      "code": "3322",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. SEMARANG",
+      "iph": 0.49,
+      "andil": "CABAI RAWIT(0.3507), CABAI MERAH(0.316), TELUR AYAM RAS(0.2913)",
+      "rankNas": 193,
+      "rankJawa": 67,
+      "rankJateng": 21
+    },
+    {
+      "code": "5106",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "BALI",
+      "name": "KAB. BANGLI",
+      "iph": 0.49,
+      "andil": "CABAI RAWIT(0.8213), BERAS(0.1967), BAWANG MERAH(0.1105)",
+      "rankNas": 194
+    },
+    {
+      "code": "6204",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. BARITO SELATAN",
+      "iph": 0.49,
+      "andil": "DAGING AYAM RAS(0.1901), CABAI MERAH(0.1079), BAWANG MERAH(0.0946)",
+      "rankNas": 195
+    },
+    {
+      "code": "1303",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. SOLOK",
+      "iph": 0.48,
+      "andil": "CABAI MERAH(0.7348), BAWANG MERAH(0.1199), BERAS(0)",
+      "rankNas": 196
+    },
+    {
+      "code": "1105",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH TIMUR",
+      "iph": 0.47,
+      "andil": "DAGING AYAM RAS(0.2023), BERAS(0.0881), CABAI MERAH(0.0753)",
+      "rankNas": 197
+    },
+    {
+      "code": "8101",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. KEPULAUAN TANIMBAR",
+      "iph": 0.47,
+      "andil": "TEMPE(0.5573), GULA PASIR(0.2745), TAHU MENTAH(0.1644)",
+      "rankNas": 198
+    },
+    {
+      "code": "1307",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. AGAM",
+      "iph": 0.45,
+      "andil": "CABAI MERAH(0.4656), BAWANG MERAH(0.1454), CABAI RAWIT(0.015)",
+      "rankNas": 199
+    },
+    {
+      "code": "1613",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. MUSI RAWAS UTARA",
+      "iph": 0.44,
+      "andil": "BAWANG MERAH(0.2729), CABAI MERAH(0.0709), BAWANG PUTIH(0.0506)",
+      "rankNas": 200
+    },
+    {
+      "code": "1372",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KOTA SOLOK",
+      "iph": 0.43,
+      "andil": "BAWANG MERAH(0.5343), CABAI MERAH(0.2197), UDANG BASAH(0.0278)",
+      "rankNas": 201
+    },
+    {
+      "code": "3325",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. BATANG",
+      "iph": 0.43,
+      "andil": "CABAI RAWIT(0.1971), CABAI MERAH(0.1725), BAWANG MERAH(0.1295)",
+      "rankNas": 202,
+      "rankJawa": 68,
+      "rankJateng": 22
+    },
+    {
+      "code": "6208",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. SERUYAN",
+      "iph": 0.43,
+      "andil": "DAGING AYAM RAS(0.1676), BAWANG MERAH(0.1171), CABAI RAWIT(0.1119)",
+      "rankNas": 203
+    },
+    {
+      "code": "1605",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. MUSI RAWAS",
+      "iph": 0.41,
+      "andil": "BERAS(0.6483), BAWANG MERAH(0.0379), GULA PASIR(0.0344)",
+      "rankNas": 204
+    },
+    {
+      "code": "6310",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. TANAH BUMBU",
+      "iph": 0.4,
+      "andil": "CABAI MERAH(0.3352), BAWANG MERAH(0.0782), GULA PASIR(0.0399)",
+      "rankNas": 205
+    },
+    {
+      "code": "6411",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KAB. MAHAKAM ULU",
+      "iph": 0.4,
+      "andil": "UDANG BASAH(0.2242), CABAI MERAH(0.1769), TELUR AYAM RAS(0.0019)",
+      "rankNas": 206
+    },
+    {
+      "code": "9708",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. PEGUNUNGAN BINTANG",
+      "iph": 0.4,
+      "andil": "CABAI MERAH(0.4229), BERAS(0), TEPUNG TERIGU(0)",
+      "rankNas": 207
+    },
+    {
+      "code": "1805",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. LAMPUNG TENGAH",
+      "iph": 0.39,
+      "andil": "TELUR AYAM RAS(0.1022), DAGING AYAM RAS(0.091), CABAI MERAH(0.0876)",
+      "rankNas": 208
+    },
+    {
+      "code": "7308",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. MAROS",
+      "iph": 0.38,
+      "andil": "CABAI RAWIT(0.8758), UDANG BASAH(0.2451), BAWANG MERAH(0.0913)",
+      "rankNas": 209
+    },
+    {
+      "code": "7309",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. PANGKAJENE KEPULAUAN",
+      "iph": 0.38,
+      "andil": "CABAI RAWIT(1.1945), TAHU MENTAH(0), TEMPE(0)",
+      "rankNas": 210
+    },
+    {
+      "code": "1810",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. PRINGSEWU",
+      "iph": 0.37,
+      "andil": "CABAI MERAH(0.1752), BERAS(0.1691), CABAI RAWIT(0.0599)",
+      "rankNas": 211
+    },
+    {
+      "code": "3603",
+      "pulau": "Jawa",
+      "prov": "BANTEN",
+      "name": "KAB. TANGERANG",
+      "iph": 0.36,
+      "andil": "CABAI RAWIT(0.3007), TELUR AYAM RAS(0.1331), BAWANG MERAH(0.0926)",
+      "rankNas": 212,
+      "rankJawa": 69
+    },
+    {
+      "code": "5317",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. SUMBA BARAT DAYA",
+      "iph": 0.36,
+      "andil": "BERAS(0.2581), DAGING AYAM RAS(0.1904), CABAI MERAH(0.1702)",
+      "rankNas": 213
+    },
+    {
+      "code": "5318",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. NAGEKEO",
+      "iph": 0.36,
+      "andil": "CABAI MERAH(0.4469), MINYAK GORENG(0.0049), MIE KERING INSTANT(0)",
+      "rankNas": 214
+    },
+    {
+      "code": "6212",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. BARITO TIMUR",
+      "iph": 0.33,
+      "andil": "BAWANG MERAH(0.1537), TELUR AYAM RAS(0.0989), TEPUNG TERIGU(0.0347)",
+      "rankNas": 215
+    },
+    {
+      "code": "7503",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "GORONTALO",
+      "name": "KAB. POHUWATO",
+      "iph": 0.33,
+      "andil": "CABAI RAWIT(1.0966), BERAS(0), TEPUNG TERIGU(0)",
+      "rankNas": 216
+    },
+    {
+      "code": "1803",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. LAMPUNG SELATAN",
+      "iph": 0.31,
+      "andil": "MINYAK GORENG(0.1069), TEPUNG TERIGU(0.1037), CABAI MERAH(0.0579)",
+      "rankNas": 217
+    },
+    {
+      "code": "8208",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. PULAU TALIABU",
+      "iph": 0.31,
+      "andil": "CABAI RAWIT(0.5162), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 218
+    },
+    {
+      "code": "9104",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. TELUK BINTUNI",
+      "iph": 0.31,
+      "andil": "CABAI RAWIT(0.381), CABAI MERAH(0.2988), DAGING AYAM RAS(0)",
+      "rankNas": 219
+    },
+    {
+      "code": "8272",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KOTA TIDORE KEPULAUAN",
+      "iph": 0.29,
+      "andil": "CABAI MERAH(0.26), CABAI RAWIT(0.0628), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 220
+    },
+    {
+      "code": "3320",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. JEPARA",
+      "iph": 0.28,
+      "andil": "TELUR AYAM RAS(0.2857), UDANG BASAH(0.0753), GULA PASIR(0.0519)",
+      "rankNas": 221,
+      "rankJawa": 70,
+      "rankJateng": 23
+    },
+    {
+      "code": "1117",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. BENER MERIAH",
+      "iph": 0.24,
+      "andil": "CABAI MERAH(0.2437), UDANG BASAH(0.1188), BAWANG MERAH(0.0792)",
+      "rankNas": 222
+    },
+    {
+      "code": "7406",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. BOMBANA",
+      "iph": 0.23,
+      "andil": "GULA PASIR(0.1666), CABAI MERAH(0.1047), CABAI RAWIT(0.0657)",
+      "rankNas": 223
+    },
+    {
+      "code": "8204",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. HALMAHERA SELATAN",
+      "iph": 0.23,
+      "andil": "CABAI RAWIT(0.2906), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 224
+    },
+    {
+      "code": "3206",
+      "pulau": "Jawa",
+      "prov": "JAWA BARAT",
+      "name": "KAB. TASIKMALAYA",
+      "iph": 0.22,
+      "andil": "TEMPE(0.0751), CABAI MERAH(0.0667), TAHU MENTAH(0.045)",
+      "rankNas": 225,
+      "rankJawa": 71
+    },
+    {
+      "code": "6211",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. GUNUNG MAS",
+      "iph": 0.22,
+      "andil": "DAGING AYAM RAS(0.3072), CABAI MERAH(0.2185), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 226
+    },
+    {
+      "code": "5307",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. ALOR",
+      "iph": 0.21,
+      "andil": "GULA PASIR(0.1863), TELUR AYAM RAS(0.0469), BAWANG MERAH(0.0411)",
+      "rankNas": 227
+    },
+    {
+      "code": "5315",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. MANGGARAI BARAT",
+      "iph": 0.21,
+      "andil": "CABAI RAWIT(0.1649), CABAI MERAH(0.0482), JERUK(0.0165)",
+      "rankNas": 228
+    },
+    {
+      "code": "7413",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. MUNA BARAT",
+      "iph": 0.21,
+      "andil": "TELUR AYAM RAS(0.1484), CABAI RAWIT(0.1455), BERAS(0)",
+      "rankNas": 229
+    },
+    {
+      "code": "5306",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. BELU",
+      "iph": 0.2,
+      "andil": "BAWANG MERAH(0.1789), CABAI RAWIT(0.03), TELUR AYAM RAS(0.0149)",
+      "rankNas": 230
+    },
+    {
+      "code": "5320",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. SABU RAIJUA",
+      "iph": 0.2,
+      "andil": "BERAS(0.11), CABAI MERAH(0.0717), TELUR AYAM RAS(0.0366)",
+      "rankNas": 231
+    },
+    {
+      "code": "7414",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. BUTON TENGAH",
+      "iph": 0.2,
+      "andil": "CABAI RAWIT(0.0719), BAWANG MERAH(0.0449), GULA PASIR(0.0287)",
+      "rankNas": 232
+    },
+    {
+      "code": "1705",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. SELUMA",
+      "iph": 0.19,
+      "andil": "DAGING SAPI(0.3542), TELUR AYAM RAS(0.2271), DAGING AYAM RAS(0.2098)",
+      "rankNas": 233
+    },
+    {
+      "code": "1802",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. TANGGAMUS",
+      "iph": 0.18,
+      "andil": "TEPUNG TERIGU(0.148), TELUR AYAM RAS(0.062), BAWANG MERAH(0.0369)",
+      "rankNas": 234
+    },
+    {
+      "code": "1377",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KOTA PARIAMAN",
+      "iph": 0.17,
+      "andil": "CABAI MERAH(0.2725), BAWANG MERAH(0.0352), BERAS(0)",
+      "rankNas": 235
+    },
+    {
+      "code": "7312",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. SOPPENG",
+      "iph": 0.16,
+      "andil": "CABAI RAWIT(0.3466), GULA PASIR(0.1053), TELUR AYAM RAS(0.0425)",
+      "rankNas": 236
+    },
+    {
+      "code": "1102",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH SINGKIL",
+      "iph": 0.15,
+      "andil": "BAWANG MERAH(0.4529), CABAI MERAH(0.2758), JERUK(0.1191)",
+      "rankNas": 237
+    },
+    {
+      "code": "1203",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. TAPANULI SELATAN",
+      "iph": 0.15,
+      "andil": "CABAI MERAH(0.1507), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 238
+    },
+    {
+      "code": "3315",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. GROBOGAN",
+      "iph": 0.15,
+      "andil": "TELUR AYAM RAS(0.2273), BAWANG MERAH(0.1543), BAWANG PUTIH(0.0411)",
+      "rankNas": 239,
+      "rankJawa": 72,
+      "rankJateng": 24
+    },
+    {
+      "code": "6402",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KAB. KUTAI BARAT",
+      "iph": 0.15,
+      "andil": "DAGING AYAM RAS(0.1534), BERAS(0), TEPUNG TERIGU(0)",
+      "rankNas": 240
+    },
+    {
+      "code": "1111",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH UTARA",
+      "iph": 0.14,
+      "andil": "BAWANG MERAH(0.1144), CABAI MERAH(0.0248), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 241
+    },
+    {
+      "code": "1572",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KOTA SUNGAI PENUH",
+      "iph": 0.14,
+      "andil": "CABAI MERAH(0.1402), TELUR AYAM RAS(0), MINYAK GORENG(0)",
+      "rankNas": 242
+    },
+    {
+      "code": "1813",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. PESISIR BARAT",
+      "iph": 0.14,
+      "andil": "TELUR AYAM RAS(0.0926), BAWANG MERAH(0.0904), CABAI MERAH(0.046)",
+      "rankNas": 243
+    },
+    {
+      "code": "1175",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KOTA SUBULUSSALAM",
+      "iph": 0.13,
+      "andil": "CABAI MERAH(0.2898), BAWANG MERAH(0.2417), MINYAK GORENG(0.0137)",
+      "rankNas": 244
+    },
+    {
+      "code": "1601",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. OGAN KOMERING ULU",
+      "iph": 0.12,
+      "andil": "CABAI MERAH(0.4041), BERAS(0.3792), TELUR AYAM RAS(0.3564)",
+      "rankNas": 245
+    },
+    {
+      "code": "7207",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. BUOL",
+      "iph": 0.1,
+      "andil": "CABAI RAWIT(1.0989), TEMPE(0.1394), BAWANG MERAH(0.0591)",
+      "rankNas": 246
+    },
+    {
+      "code": "1709",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. BENGKULU TENGAH",
+      "iph": 0.09,
+      "andil": "DAGING AYAM RAS(0.2591), BAWANG MERAH(0.1851), TELUR AYAM RAS(0.0178)",
+      "rankNas": 247
+    },
+    {
+      "code": "6104",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. MEMPAWAH",
+      "iph": 0.09,
+      "andil": "BERAS(0.4725), TELUR AYAM RAS(0.4627), BAWANG PUTIH(0.113)",
+      "rankNas": 248
+    },
+    {
+      "code": "7306",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. GOWA",
+      "iph": 0.09,
+      "andil": "CABAI RAWIT(0.8154), BERAS(0), TEPUNG TERIGU(0)",
+      "rankNas": 249
+    },
+    {
+      "code": "7317",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. LUWU",
+      "iph": 0.09,
+      "andil": "CABAI RAWIT(1.1887), SUSU BUBUK(0.0443), BAWANG MERAH(0.0058)",
+      "rankNas": 250
+    },
+    {
+      "code": "1217",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. SAMOSIR",
+      "iph": 0.07,
+      "andil": "DAGING SAPI(0.4979), BAWANG MERAH(0.0115), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 251
+    },
+    {
+      "code": "1812",
+      "pulau": "Sumatera",
+      "prov": "LAMPUNG",
+      "name": "KAB. TULANG BAWANG BARAT",
+      "iph": 0.07,
+      "andil": "CABAI MERAH(0.7135), TELUR AYAM RAS(0.1201), BAWANG MERAH(0.0724)",
+      "rankNas": 252
+    },
+    {
+      "code": "1103",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. ACEH SELATAN",
+      "iph": 0.06,
+      "andil": "BAWANG MERAH(0.1715), GULA PASIR(0.1043), MINYAK GORENG(0.027)",
+      "rankNas": 253
+    },
+    {
+      "code": "3513",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. PROBOLINGGO",
+      "iph": 0.06,
+      "andil": "DAGING SAPI(0.0715), DAGING AYAM RAS(0.0061), GULA PASIR(0.0052)",
+      "rankNas": 254,
+      "rankJawa": 73
+    },
+    {
+      "code": "6308",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. HULU SUNGAI UTARA",
+      "iph": 0.06,
+      "andil": "DAGING AYAM RAS(0.2432), BAWANG MERAH(0.0718), TELUR AYAM RAS(0.0289)",
+      "rankNas": 255
+    },
+    {
+      "code": "7307",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. SINJAI",
+      "iph": 0.06,
+      "andil": "CABAI RAWIT(0.4667), DAGING AYAM RAS(0.025), TELUR AYAM RAS(0.0123)",
+      "rankNas": 256
+    },
+    {
+      "code": "8206",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. HALMAHERA TIMUR",
+      "iph": 0.06,
+      "andil": "JERUK(0.1674), BERAS(0.1028), TEPUNG TERIGU(0.0251)",
+      "rankNas": 257
+    },
+    {
+      "code": "9606",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. INTAN JAYA",
+      "iph": 0.06,
+      "andil": "TEPUNG TERIGU(0.109), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 258
+    },
+    {
+      "code": "1201",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. NIAS",
+      "iph": 0.05,
+      "andil": "BERAS(0.5512), GULA PASIR(0.1116), BAWANG MERAH(0.0849)",
+      "rankNas": 259
+    },
+    {
+      "code": "1404",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. PELALAWAN",
+      "iph": 0.05,
+      "andil": "CABAI MERAH(0.6352), UDANG BASAH(0), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0)",
+      "rankNas": 260
+    },
+    {
+      "code": "3517",
+      "pulau": "Jawa",
+      "prov": "JAWA TIMUR",
+      "name": "KAB. JOMBANG",
+      "iph": 0.04,
+      "andil": "DAGING AYAM RAS(0.0353), MIE KERING INSTANT(0), TEPUNG TERIGU(0)",
+      "rankNas": 261,
+      "rankJawa": 74
+    },
+    {
+      "code": "1708",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. KEPAHIANG",
+      "iph": 0.03,
+      "andil": "DAGING AYAM RAS(0.4652), BAWANG MERAH(0.1018), TELUR AYAM RAS(0.0189)",
+      "rankNas": 262
+    },
+    {
+      "code": "6209",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. KATINGAN",
+      "iph": 0.03,
+      "andil": "CABAI MERAH(0.0778), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 263
+    },
+    {
+      "code": "2105",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN RIAU",
+      "name": "KAB. KEPULAUAN ANAMBAS",
+      "iph": 0.02,
+      "andil": "DAGING AYAM RAS(0.4146), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0.1048), BAWANG MERAH(0.0241)",
+      "rankNas": 264
+    },
+    {
+      "code": "7408",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. KOLAKA UTARA",
+      "iph": 0.01,
+      "andil": "TEPUNG TERIGU(0.0437), BAWANG MERAH(0.0216), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 265
+    },
+    {
+      "code": "1276",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KOTA BINJAI",
+      "iph": 0,
+      "andil": "BERAS(0.6336), DAGING AYAM RAS(0.5486), GULA PASIR(0.0489)",
+      "rankNas": 266
+    },
+    {
+      "code": "7602",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI BARAT",
+      "name": "KAB. POLEWALI MANDAR",
+      "iph": 0,
+      "andil": "CABAI MERAH(-0.845), DAGING AYAM RAS(-0.4954), TELUR AYAM RAS(-0.0872)",
+      "rankNas": 267
+    },
+    {
+      "code": "9102",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. KAIMANA",
+      "iph": 0,
+      "andil": "MINYAK GORENG(0.0276), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 268
+    },
+    {
+      "code": "9112",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. PEGUNUNGAN ARFAK",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 269
+    },
+    {
+      "code": "9428",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. MAMBERAMO RAYA",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 270
+    },
+    {
+      "code": "9504",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA SELATAN",
+      "name": "KAB. ASMAT",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 271
+    },
+    {
+      "code": "9607",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. PUNCAK",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 272
+    },
+    {
+      "code": "9608",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. PUNCAK JAYA",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 273
+    },
+    {
+      "code": "9703",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. LANNY JAYA",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 274
+    },
+    {
+      "code": "9704",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. TOLIKARA",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 275
+    },
+    {
+      "code": "9705",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. MAMBERAMO TENGAH",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 276
+    },
+    {
+      "code": "9706",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. YALIMO",
+      "iph": 0,
+      "andil": "-",
+      "rankNas": 277
+    },
+    {
+      "code": "3305",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. KEBUMEN",
+      "iph": -0.01,
+      "andil": "DAGING AYAM RAS(-0.1401), BAWANG MERAH(-0.033), BERAS(-0.005)",
+      "rankNas": 278,
+      "rankJawa": 75,
+      "rankJateng": 25
+    },
+    {
+      "code": "5305",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. TIMOR TENGAH UTARA",
+      "iph": -0.01,
+      "andil": "TEMPE(-0.0092), SUSU BUBUK(0), TELUR AYAM RAS(0)",
+      "rankNas": 279
+    },
+    {
+      "code": "7326",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. TORAJA UTARA",
+      "iph": -0.01,
+      "andil": "CABAI MERAH(-1.4585), DAGING AYAM RAS(-0.1481), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(-0.0309)",
+      "rankNas": 280
+    },
+    {
+      "code": "1301",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. KEPULAUAN MENTAWAI",
+      "iph": -0.02,
+      "andil": "CABAI MERAH(-0.021), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 281
+    },
+    {
+      "code": "7204",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. POSO",
+      "iph": -0.03,
+      "andil": "CABAI MERAH(-0.2251), CABAI RAWIT(-0.1187), JERUK(0)",
+      "rankNas": 282
+    },
+    {
+      "code": "9603",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. DEIYAI",
+      "iph": -0.03,
+      "andil": "BERAS(-0.1117), CABAI RAWIT(0), BAWANG MERAH(0)",
+      "rankNas": 283
+    },
+    {
+      "code": "1702",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. REJANG LEBONG",
+      "iph": -0.04,
+      "andil": "CABAI RAWIT(-0.3638), UDANG BASAH(-0.1659), BAWANG MERAH(-0.027)",
+      "rankNas": 284
+    },
+    {
+      "code": "1218",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. SERDANG BEDAGAI",
+      "iph": -0.05,
+      "andil": "CABAI RAWIT(-0.5405), CABAI MERAH(-0.1599), BERAS(-0.0365)",
+      "rankNas": 285
+    },
+    {
+      "code": "1213",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. LANGKAT",
+      "iph": -0.08,
+      "andil": "DAGING AYAM RAS(-0.3238), BAWANG PUTIH(-0.0771), CABAI RAWIT(-0.0596)",
+      "rankNas": 286
+    },
+    {
+      "code": "9420",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. KEEROM",
+      "iph": -0.08,
+      "andil": "CABAI RAWIT(-0.3906), CABAI MERAH(-0.3116), SUSU BUBUK(0)",
+      "rankNas": 287
+    },
+    {
+      "code": "5301",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. SUMBA BARAT",
+      "iph": -0.09,
+      "andil": "CABAI MERAH(-0.0915), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 288
+    },
+    {
+      "code": "1707",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. LEBONG",
+      "iph": -0.16,
+      "andil": "DAGING AYAM RAS(-0.2522), CABAI RAWIT(-0.1713), BERAS(0)",
+      "rankNas": 289
+    },
+    {
+      "code": "6501",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN UTARA",
+      "name": "KAB. MALINAU",
+      "iph": -0.18,
+      "andil": "CABAI MERAH(-0.1943), CABAI RAWIT(-0.036), BAWANG MERAH(-0.0048)",
+      "rankNas": 290
+    },
+    {
+      "code": "1101",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. SIMEULUE",
+      "iph": -0.19,
+      "andil": "DAGING AYAM RAS(-0.2634), TELUR AYAM RAS(-0.0571), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 291
+    },
+    {
+      "code": "1222",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. LABUHANBATU SELATAN",
+      "iph": -0.19,
+      "andil": "CABAI MERAH(-0.5671), DAGING SAPI(-0.1834), BERAS(-0.0453)",
+      "rankNas": 292
+    },
+    {
+      "code": "1113",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. GAYO LUES",
+      "iph": -0.23,
+      "andil": "JERUK(-0.3959), CABAI RAWIT(-0.2267), TELUR AYAM RAS(-0.0262)",
+      "rankNas": 293
+    },
+    {
+      "code": "9427",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. SUPIORI",
+      "iph": -0.24,
+      "andil": "MINYAK GORENG(-0.1856), CABAI MERAH(-0.0453), SUSU BUBUK UNTUK BALITA(-0.0077)",
+      "rankNas": 294
+    },
+    {
+      "code": "8203",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. KEPULAUAN SULA",
+      "iph": -0.25,
+      "andil": "CABAI RAWIT(-0.2089), CABAI MERAH(-0.16), GULA PASIR(-0.0492)",
+      "rankNas": 295
+    },
+    {
+      "code": "1704",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. KAUR",
+      "iph": -0.26,
+      "andil": "DAGING AYAM RAS(-0.1259), CABAI MERAH(-0.0718), BAWANG PUTIH(-0.0267)",
+      "rankNas": 296
+    },
+    {
+      "code": "8201",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU UTARA",
+      "name": "KAB. HALMAHERA BARAT",
+      "iph": -0.26,
+      "andil": "CABAI MERAH(-0.2308), MINYAK GORENG(-0.1333), SUSU BUBUK(-0.0056)",
+      "rankNas": 297
+    },
+    {
+      "code": "1703",
+      "pulau": "Sumatera",
+      "prov": "BENGKULU",
+      "name": "KAB. BENGKULU UTARA",
+      "iph": -0.28,
+      "andil": "CABAI RAWIT(-0.2188), DAGING SAPI(-0.2046), BERAS(-0.066)",
+      "rankNas": 298
+    },
+    {
+      "code": "7201",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. BANGGAI KEPULAUAN",
+      "iph": -0.32,
+      "andil": "CABAI MERAH(-0.5937), BAWANG PUTIH(-0.0301), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(0)",
+      "rankNas": 299
+    },
+    {
+      "code": "1172",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KOTA SABANG",
+      "iph": -0.33,
+      "andil": "DAGING AYAM RAS(-0.6776), CABAI RAWIT(-0.1705), GULA PASIR(-0.1689)",
+      "rankNas": 300
+    },
+    {
+      "code": "7212",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. MOROWALI UTARA",
+      "iph": -0.33,
+      "andil": "BAWANG MERAH(-0.3473), TELUR AYAM RAS(-0.1272), CABAI MERAH(-0.0573)",
+      "rankNas": 301
+    },
+    {
+      "code": "7211",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. BANGGAI LAUT",
+      "iph": -0.34,
+      "andil": "CABAI RAWIT(-0.2504), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(-0.0815), BAWANG PUTIH(-0.02)",
+      "rankNas": 302
+    },
+    {
+      "code": "9701",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA PEGUNUNGAN",
+      "name": "KAB. NDUGA",
+      "iph": -0.34,
+      "andil": "UDANG BASAH(-0.1114), BAWANG MERAH(-0.1109), BAWANG PUTIH(-0.0364)",
+      "rankNas": 303
+    },
+    {
+      "code": "1225",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. NIAS BARAT",
+      "iph": -0.35,
+      "andil": "DAGING AYAM RAS(-0.3292), BERAS(-0.0738), DAGING SAPI(0)",
+      "rankNas": 304
+    },
+    {
+      "code": "7401",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. BUTON",
+      "iph": -0.35,
+      "andil": "IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(-0.4969), TAHU MENTAH(0), TEMPE(0)",
+      "rankNas": 305
+    },
+    {
+      "code": "1274",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KOTA TEBING TINGGI",
+      "iph": -0.36,
+      "andil": "CABAI RAWIT(-0.2834), CABAI MERAH(-0.2538), UDANG BASAH(-0.0421)",
+      "rankNas": 306
+    },
+    {
+      "code": "7301",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. KEPULAUAN SELAYAR",
+      "iph": -0.36,
+      "andil": "CABAI MERAH(-0.4587), BAWANG MERAH(-0.0538), BERAS(0)",
+      "rankNas": 307
+    },
+    {
+      "code": "6101",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. SAMBAS",
+      "iph": -0.37,
+      "andil": "CABAI MERAH(-0.7529), CABAI RAWIT(-0.1589), DAGING AYAM RAS(-0.1088)",
+      "rankNas": 308
+    },
+    {
+      "code": "5311",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. ENDE",
+      "iph": -0.38,
+      "andil": "BERAS(-0.1851), CABAI MERAH(-0.1307), BAWANG PUTIH(-0.0502)",
+      "rankNas": 309
+    },
+    {
+      "code": "1306",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. PADANG PARIAMAN",
+      "iph": -0.4,
+      "andil": "CABAI MERAH(-0.7228), BAWANG PUTIH(-0.0101), SUSU BUBUK UNTUK BALITA(0)",
+      "rankNas": 310
+    },
+    {
+      "code": "9409",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. BIAK NUMFOR",
+      "iph": -0.43,
+      "andil": "CABAI MERAH(-0.9312), CABAI RAWIT(-0.1725), MINYAK GORENG(-0.171)",
+      "rankNas": 311
+    },
+    {
+      "code": "1604",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. LAHAT",
+      "iph": -0.45,
+      "andil": "CABAI MERAH(-0.5722), CABAI RAWIT(-0.1886), DAGING SAPI(0)",
+      "rankNas": 312
+    },
+    {
+      "code": "1305",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. TANAH DATAR",
+      "iph": -0.48,
+      "andil": "CABAI MERAH(-0.3902), BAWANG MERAH(-0.1713), BERAS(0)",
+      "rankNas": 313
+    },
+    {
+      "code": "8107",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. SERAM BAGIAN TIMUR",
+      "iph": -0.51,
+      "andil": "CABAI MERAH(-0.426), CABAI RAWIT(-0.2585), BAWANG PUTIH(-0.1335)",
+      "rankNas": 314
+    },
+    {
+      "code": "1401",
+      "pulau": "Sumatera",
+      "prov": "RIAU",
+      "name": "KAB. KUANTAN SINGINGI",
+      "iph": -0.53,
+      "andil": "DAGING AYAM RAS(-0.7283), CABAI RAWIT(-0.2235), CABAI MERAH(-0.1882)",
+      "rankNas": 315
+    },
+    {
+      "code": "5309",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. FLORES TIMUR",
+      "iph": -0.57,
+      "andil": "CABAI RAWIT(-0.2674), CABAI MERAH(-0.18), DAGING AYAM RAS(-0.1173)",
+      "rankNas": 316
+    },
+    {
+      "code": "3101",
+      "pulau": "Jawa",
+      "prov": "DKI JAKARTA",
+      "name": "KAB. ADM. KEP. SERIBU",
+      "iph": -0.58,
+      "andil": "CABAI MERAH(-0.4251), BAWANG MERAH(-0.2514), DAGING AYAM RAS(-0.1391)",
+      "rankNas": 317,
+      "rankJawa": 76
+    },
+    {
+      "code": "6205",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. BARITO UTARA",
+      "iph": -0.58,
+      "andil": "DAGING AYAM RAS(-0.3932), CABAI MERAH(-0.206), SUSU BUBUK(-0.0804)",
+      "rankNas": 318
+    },
+    {
+      "code": "7316",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. ENREKANG",
+      "iph": -0.67,
+      "andil": "CABAI MERAH(-0.7308), DAGING AYAM RAS(-0.3096), MINYAK GORENG(-0.0467)",
+      "rankNas": 319
+    },
+    {
+      "code": "1216",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. PAKPAK BHARAT",
+      "iph": -0.76,
+      "andil": "BERAS(-0.4929), CABAI MERAH(-0.4081), MINYAK GORENG(-0.1923)",
+      "rankNas": 320
+    },
+    {
+      "code": "3318",
+      "pulau": "Jawa",
+      "prov": "JAWA TENGAH",
+      "name": "KAB. PATI",
+      "iph": -0.76,
+      "andil": "BERAS(-0.8025), MINYAK GORENG(-0.134), TEPUNG TERIGU(-0.0948)",
+      "rankNas": 321,
+      "rankJawa": 77,
+      "rankJateng": 26
+    },
+    {
+      "code": "1110",
+      "pulau": "Sumatera",
+      "prov": "ACEH",
+      "name": "KAB. BIREUEN",
+      "iph": -0.77,
+      "andil": "DAGING AYAM RAS(-1.1907), GULA PASIR(-0.0885), TELUR AYAM RAS(-0.0345)",
+      "rankNas": 322
+    },
+    {
+      "code": "6102",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. BENGKAYANG",
+      "iph": -0.79,
+      "andil": "CABAI MERAH(-0.6011), CABAI RAWIT(-0.5042), BERAS(0)",
+      "rankNas": 323
+    },
+    {
+      "code": "5316",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. SUMBA TENGAH",
+      "iph": -0.82,
+      "andil": "DAGING AYAM RAS(-0.9532), SUSU BUBUK UNTUK BALITA(0), GULA PASIR(0)",
+      "rankNas": 324
+    },
+    {
+      "code": "6207",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TENGAH",
+      "name": "KAB. LAMANDAU",
+      "iph": -0.84,
+      "andil": "MINYAK GORENG(-0.7698), CABAI MERAH(-0.4778), CABAI RAWIT(-0.188)",
+      "rankNas": 325
+    },
+    {
+      "code": "8109",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. BURU SELATAN",
+      "iph": -0.84,
+      "andil": "CABAI MERAH(-1.2341), CABAI RAWIT(-0.3091), BAWANG MERAH(-0.0485)",
+      "rankNas": 326
+    },
+    {
+      "code": "1607",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KAB. BANYUASIN",
+      "iph": -0.85,
+      "andil": "DAGING AYAM RAS(-0.8537), BERAS(0), TEPUNG TERIGU(0)",
+      "rankNas": 327
+    },
+    {
+      "code": "5303",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. KUPANG",
+      "iph": -0.87,
+      "andil": "DAGING AYAM RAS(-0.7694), CABAI MERAH(-0.3938), JERUK(-0.0083)",
+      "rankNas": 328
+    },
+    {
+      "code": "7208",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. PARIGI MOUTONG",
+      "iph": -0.88,
+      "andil": "CABAI MERAH(-1.3209), TELUR AYAM RAS(-0.1967), DAGING AYAM RAS(-0.1583)",
+      "rankNas": 329
+    },
+    {
+      "code": "7409",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. BUTON UTARA",
+      "iph": -0.88,
+      "andil": "CABAI RAWIT(-0.7879), CABAI MERAH(-0.351), TELUR AYAM RAS(-0.092)",
+      "rankNas": 330
+    },
+    {
+      "code": "8106",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. SERAM BAGIAN BARAT",
+      "iph": -0.95,
+      "andil": "CABAI RAWIT(-0.4121), CABAI MERAH(-0.3594), DAGING AYAM RAS(-0.2727)",
+      "rankNas": 331
+    },
+    {
+      "code": "6311",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN SELATAN",
+      "name": "KAB. BALANGAN",
+      "iph": -0.98,
+      "andil": "CABAI RAWIT(-0.705), CABAI MERAH(-0.173), TELUR AYAM RAS(-0.0527)",
+      "rankNas": 332
+    },
+    {
+      "code": "1373",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KOTA SAWAHLUNTO",
+      "iph": -1.01,
+      "andil": "DAGING SAPI(-1.0341), DAGING AYAM RAS(-0.2283), CABAI MERAH(-0.1841)",
+      "rankNas": 333
+    },
+    {
+      "code": "9101",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. FAK FAK",
+      "iph": -1.01,
+      "andil": "CABAI MERAH(-0.5736), PISANG(-0.3836), MINYAK GORENG(-0.1965)",
+      "rankNas": 334
+    },
+    {
+      "code": "6105",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. SANGGAU",
+      "iph": -1.02,
+      "andil": "DAGING AYAM RAS(-0.4281), CABAI RAWIT(-0.4169), BAWANG MERAH(-0.1456)",
+      "rankNas": 335
+    },
+    {
+      "code": "7315",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI SELATAN",
+      "name": "KAB. PINRANG",
+      "iph": -1.1,
+      "andil": "CABAI MERAH(-0.7209), DAGING AYAM RAS(-0.5877), BAWANG PUTIH(-0.0119)",
+      "rankNas": 336
+    },
+    {
+      "code": "9408",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA",
+      "name": "KAB. KEPULAUAN YAPEN",
+      "iph": -1.12,
+      "andil": "CABAI MERAH(-0.7324), CABAI RAWIT(-0.4334), SUSU BUBUK(0)",
+      "rankNas": 337
+    },
+    {
+      "code": "6103",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. LANDAK",
+      "iph": -1.26,
+      "andil": "CABAI MERAH(-1.3536), CABAI RAWIT(-0.6146), DAGING AYAM RAS(-0.1804)",
+      "rankNas": 338
+    },
+    {
+      "code": "6108",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. KAPUAS HULU",
+      "iph": -1.3,
+      "andil": "CABAI RAWIT(-1.0746), CABAI MERAH(-0.6896), SUSU BUBUK(-0.5782)",
+      "rankNas": 339
+    },
+    {
+      "code": "6109",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. SEKADAU",
+      "iph": -1.35,
+      "andil": "CABAI MERAH(-1.7076), DAGING AYAM RAS(-0.6738), UDANG BASAH(-0.2317)",
+      "rankNas": 340
+    },
+    {
+      "code": "7205",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. DONGGALA",
+      "iph": -1.37,
+      "andil": "CABAI MERAH(-1.6927), BERAS(-0.5829), TELUR AYAM RAS(-0.1679)",
+      "rankNas": 341
+    },
+    {
+      "code": "7407",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. WAKATOBI",
+      "iph": -1.42,
+      "andil": "CABAI MERAH(-0.7467), BAWANG MERAH(-0.6259), TELUR AYAM RAS(-0.4272)",
+      "rankNas": 342
+    },
+    {
+      "code": "6112",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. KUBU RAYA",
+      "iph": -1.45,
+      "andil": "CABAI MERAH(-0.6768), CABAI RAWIT(-0.354), DAGING SAPI(-0.3273)",
+      "rankNas": 343
+    },
+    {
+      "code": "7210",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. SIGI",
+      "iph": -1.45,
+      "andil": "CABAI MERAH(-1.9163), CABAI RAWIT(-0.0832), GULA PASIR(-0.0686)",
+      "rankNas": 344
+    },
+    {
+      "code": "7209",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGAH",
+      "name": "KAB. TOJO UNA UNA",
+      "iph": -1.58,
+      "andil": "CABAI MERAH(-1.1496), CABAI RAWIT(-0.4354), BERAS(0)",
+      "rankNas": 345
+    },
+    {
+      "code": "1503",
+      "pulau": "Sumatera",
+      "prov": "JAMBI",
+      "name": "KAB. SAROLANGUN",
+      "iph": -1.64,
+      "andil": "CABAI MERAH(-1.6386), CABAI RAWIT(-0.3974), BAWANG MERAH(-0.0032)",
+      "rankNas": 346
+    },
+    {
+      "code": "5206",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA BARAT",
+      "name": "KAB. BIMA",
+      "iph": -1.74,
+      "andil": "DAGING SAPI(-0.8337), BERAS(-0.3923), DAGING AYAM RAS(-0.3081)",
+      "rankNas": 347
+    },
+    {
+      "code": "1673",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA SELATAN",
+      "name": "KOTA PAGAR ALAM",
+      "iph": -1.78,
+      "andil": "DAGING SAPI(-1.2243), CABAI MERAH(-0.3631), CABAI RAWIT(-0.2722)",
+      "rankNas": 348
+    },
+    {
+      "code": "2103",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN RIAU",
+      "name": "KAB. NATUNA",
+      "iph": -2.14,
+      "andil": "CABAI RAWIT(-1.02), CABAI MERAH(-0.8724), BAWANG PUTIH(-0.2104)",
+      "rankNas": 349
+    },
+    {
+      "code": "7412",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI TENGGARA",
+      "name": "KAB. KONAWE KEPULAUAN",
+      "iph": -2.17,
+      "andil": "CABAI MERAH(-0.8527), TAHU MENTAH(-0.5057), IKAN KEMBUNG/IKAN GEMBUNG/ IKAN BANYAR/IKAN GEMBOLO/ IKAN ASO-ASO(-0.2528)",
+      "rankNas": 350
+    },
+    {
+      "code": "6404",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN TIMUR",
+      "name": "KAB. KUTAI TIMUR",
+      "iph": -2.21,
+      "andil": "CABAI MERAH(-1.053), CABAI RAWIT(-0.5944), DAGING AYAM RAS(-0.2495)",
+      "rankNas": 351
+    },
+    {
+      "code": "5313",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "NUSA TENGGARA TIMUR",
+      "name": "KAB. MANGGARAI",
+      "iph": -2.27,
+      "andil": "BERAS(-1.9738), CABAI RAWIT(-0.2764), DAGING AYAM RAS(-0.1448)",
+      "rankNas": 352
+    },
+    {
+      "code": "2102",
+      "pulau": "Sumatera",
+      "prov": "KEPULAUAN RIAU",
+      "name": "KAB. BINTAN",
+      "iph": -2.33,
+      "andil": "TAHU MENTAH(-0.7952), TEMPE(-0.6262), BERAS(-0.4717)",
+      "rankNas": 353
+    },
+    {
+      "code": "9111",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA BARAT",
+      "name": "KAB. MANOKWARI SELATAN",
+      "iph": -2.43,
+      "andil": "CABAI RAWIT(-0.865), CABAI MERAH(-0.7313), BAWANG PUTIH(-0.3)",
+      "rankNas": 354
+    },
+    {
+      "code": "1309",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA BARAT",
+      "name": "KAB. PASAMAN",
+      "iph": -2.52,
+      "andil": "CABAI MERAH(-2.1949), DAGING AYAM RAS(-0.3487), MINYAK GORENG(-0.0442)",
+      "rankNas": 355
+    },
+    {
+      "code": "1224",
+      "pulau": "Sumatera",
+      "prov": "SUMATERA UTARA",
+      "name": "KAB. NIAS UTARA",
+      "iph": -2.71,
+      "andil": "BERAS(-2.6069), MINYAK GORENG(-0.2936), BAWANG MERAH(-0.1053)",
+      "rankNas": 356
+    },
+    {
+      "code": "6110",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "KALIMANTAN BARAT",
+      "name": "KAB. MELAWI",
+      "iph": -2.78,
+      "andil": "CABAI MERAH(-1.7739), CABAI RAWIT(-0.888), DAGING AYAM RAS(-0.3536)",
+      "rankNas": 357
+    },
+    {
+      "code": "8104",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "MALUKU",
+      "name": "KAB. BURU",
+      "iph": -3.26,
+      "andil": "CABAI MERAH(-2.8214), CABAI RAWIT(-0.3401), TELUR AYAM RAS(-0.1005)",
+      "rankNas": 358
+    },
+    {
+      "code": "9605",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "PAPUA TENGAH",
+      "name": "KAB. PANIAI",
+      "iph": -3.83,
+      "andil": "CABAI RAWIT(-3.3457), CABAI MERAH(-0.6091), TEPUNG TERIGU(0)",
+      "rankNas": 359
+    },
+    {
+      "code": "7110",
+      "pulau": "Luar Jawa-Sumatera",
+      "prov": "SULAWESI UTARA",
+      "name": "KAB. BOLAANG MONGONDOW SELATAN",
+      "iph": -4.76,
+      "andil": "CABAI RAWIT(-2.5233), DAGING SAPI(-1.2865), BERAS(-0.4999)",
+      "rankNas": 360
+    }
+  ],
+  "provinsi_38": [
+    {
+      "code": "51",
+      "name": "BALI",
+      "iph": 2.15,
+      "andil": "CABAI RAWIT(0.683132), DAGING SAPI(0.524021), BAWANG MERAH(0.239755)",
+      "rank": 1
+    },
+    {
+      "code": "34",
+      "name": "DI YOGYAKARTA",
+      "iph": 2.02,
+      "andil": "TELUR AYAM RAS(0.748548), DAGING AYAM RAS(0.503532), CABAI MERAH(0.44254)",
+      "rank": 2
+    },
+    {
+      "code": "19",
+      "name": "KEPULAUAN BANGKA BELITUNG",
+      "iph": 1.99,
+      "andil": "DAGING AYAM RAS(0.668761), CABAI MERAH(0.518816), CABAI RAWIT(0.304657)",
+      "rank": 3
+    },
+    {
+      "code": "35",
+      "name": "JAWA TIMUR",
+      "iph": 1.79,
+      "andil": "CABAI RAWIT(0.524269), TELUR AYAM RAS(0.358075), CABAI MERAH(0.254311)",
+      "rank": 4
+    },
+    {
+      "code": "71",
+      "name": "SULAWESI UTARA",
+      "iph": 1.64,
+      "andil": "CABAI RAWIT(1.36155), CABAI MERAH(0.25128), BAWANG MERAH(0.137138)",
+      "rank": 5
+    },
+    {
+      "code": "32",
+      "name": "JAWA BARAT",
+      "iph": 1.62,
+      "andil": "TELUR AYAM RAS(0.352734), CABAI MERAH(0.340721), CABAI RAWIT(0.268359)",
+      "rank": 6
+    },
+    {
+      "code": "33",
+      "name": "JAWA TENGAH",
+      "iph": 1.29,
+      "andil": "TELUR AYAM RAS(0.345246), CABAI MERAH(0.299741), CABAI RAWIT(0.292811)",
+      "rank": 7
+    },
+    {
+      "code": "75",
+      "name": "GORONTALO",
+      "iph": 1.23,
+      "andil": "CABAI RAWIT(1.48357), PISANG(0.118485), GULA PASIR(0.0559048)",
+      "rank": 8
+    },
+    {
+      "code": "95",
+      "name": "PAPUA SELATAN",
+      "iph": 1.2,
+      "andil": "CABAI MERAH(0.454927), CABAI RAWIT(0.234343), TAHU MENTAH(0.119059)",
+      "rank": 9
+    },
+    {
+      "code": "52",
+      "name": "NUSA TENGGARA BARAT",
+      "iph": 1.19,
+      "andil": "CABAI RAWIT(0.920596), CABAI MERAH(0.299451), BERAS(0.181356)",
+      "rank": 10
+    },
+    {
+      "code": "92",
+      "name": "PAPUA BARAT DAYA",
+      "iph": 1.15,
+      "andil": "CABAI RAWIT(0.558841), BERAS(0.374086), CABAI MERAH(0.214036)",
+      "rank": 11
+    },
+    {
+      "code": "14",
+      "name": "RIAU",
+      "iph": 0.97,
+      "andil": "CABAI MERAH(0.62229), DAGING AYAM RAS(0.177875), BAWANG MERAH(0.107538)",
+      "rank": 12
+    },
+    {
+      "code": "15",
+      "name": "JAMBI",
+      "iph": 0.94,
+      "andil": "BERAS(0.415575), CABAI MERAH(0.396456), BAWANG MERAH(0.114642)",
+      "rank": 13
+    },
+    {
+      "code": "63",
+      "name": "KALIMANTAN SELATAN",
+      "iph": 0.86,
+      "andil": "DAGING AYAM RAS(0.344394), BAWANG MERAH(0.191819), TELUR AYAM RAS(0.156411)",
+      "rank": 14
+    },
+    {
+      "code": "36",
+      "name": "BANTEN",
+      "iph": 0.8,
+      "andil": "CABAI RAWIT(0.343711), TELUR AYAM RAS(0.208646), CABAI MERAH(0.13282)",
+      "rank": 15
+    },
+    {
+      "code": "18",
+      "name": "LAMPUNG",
+      "iph": 0.78,
+      "andil": "CABAI MERAH(0.292434), BAWANG MERAH(0.0727329), BERAS(0.0701055)",
+      "rank": 16
+    },
+    {
+      "code": "76",
+      "name": "SULAWESI BARAT",
+      "iph": 0.69,
+      "andil": "CABAI RAWIT(0.978691), BERAS(0.207452), DAGING SAPI(0.160085)",
+      "rank": 17
+    },
+    {
+      "code": "12",
+      "name": "SUMATERA UTARA",
+      "iph": 0.65,
+      "andil": "DAGING AYAM RAS(0.234842), BAWANG MERAH(0.13296), JERUK(0.075314)",
+      "rank": 18
+    },
+    {
+      "code": "62",
+      "name": "KALIMANTAN TENGAH",
+      "iph": 0.65,
+      "andil": "DAGING AYAM RAS(0.199714), BAWANG MERAH(0.132229), CABAI RAWIT(0.0599753)",
+      "rank": 19
+    },
+    {
+      "code": "16",
+      "name": "SUMATERA SELATAN",
+      "iph": 0.62,
+      "andil": "BERAS(0.225157), CABAI MERAH(0.192648), TELUR AYAM RAS(0.154636)",
+      "rank": 20
+    },
+    {
+      "code": "82",
+      "name": "MALUKU UTARA",
+      "iph": 0.45,
+      "andil": "CABAI RAWIT(0.467919), BERAS(0.0947959), TELUR AYAM RAS(0.0521455)",
+      "rank": 21
+    },
+    {
+      "code": "11",
+      "name": "ACEH",
+      "iph": 0.42,
+      "andil": "CABAI MERAH(0.416045), BAWANG MERAH(0.174632), DAGING SAPI(0.0452025)",
+      "rank": 22
+    },
+    {
+      "code": "74",
+      "name": "SULAWESI TENGGARA",
+      "iph": 0.32,
+      "andil": "CABAI RAWIT(0.259921), GULA PASIR(0.0834397), DAGING AYAM RAS(0.0226401)",
+      "rank": 23
+    },
+    {
+      "code": "73",
+      "name": "SULAWESI SELATAN",
+      "iph": 0.28,
+      "andil": "CABAI RAWIT(0.860934), UDANG BASAH(0.0384582), BAWANG MERAH(0.0255742)",
+      "rank": 24
+    },
+    {
+      "code": "64",
+      "name": "KALIMANTAN TIMUR",
+      "iph": 0.14,
+      "andil": "DAGING AYAM RAS(0.535869), TELUR AYAM RAS(0.203289), CABAI RAWIT(0.199015)",
+      "rank": 25
+    },
+    {
+      "code": "13",
+      "name": "SUMATERA BARAT",
+      "iph": 0.13,
+      "andil": "BAWANG MERAH(0.167954), CABAI MERAH(0.0866757), GULA PASIR(0.00671721)",
+      "rank": 26
+    },
+    {
+      "code": "97",
+      "name": "PAPUA PEGUNUNGAN",
+      "iph": 0.1,
+      "andil": "CABAI MERAH(0.0786959), MINYAK GORENG(0.042623), CABAI RAWIT(0.0304629)",
+      "rank": 27
+    },
+    {
+      "code": "17",
+      "name": "BENGKULU",
+      "iph": 0.03,
+      "andil": "DAGING AYAM RAS(0.142102), CABAI MERAH(0.0839331), BAWANG MERAH(0.0747804)",
+      "rank": 28
+    },
+    {
+      "code": "65",
+      "name": "KALIMANTAN UTARA",
+      "iph": -0.01,
+      "andil": "CABAI MERAH(-0.174613), CABAI RAWIT(-0.0610456), TAHU MENTAH(0)",
+      "rank": 29
+    },
+    {
+      "code": "94",
+      "name": "PAPUA",
+      "iph": -0.01,
+      "andil": "CABAI MERAH(-0.434743), CABAI RAWIT(-0.17709), BAWANG PUTIH(-0.0207187)",
+      "rank": 30
+    },
+    {
+      "code": "53",
+      "name": "NUSA TENGGARA TIMUR",
+      "iph": -0.07,
+      "andil": "DAGING AYAM RAS(-0.0945122), BERAS(-0.0667564), BAWANG PUTIH(-0.0281712)",
+      "rank": 31
+    },
+    {
+      "code": "91",
+      "name": "PAPUA BARAT",
+      "iph": -0.23,
+      "andil": "CABAI MERAH(-0.116249), BAWANG MERAH(-0.104535), PISANG(-0.0994187)",
+      "rank": 32
+    },
+    {
+      "code": "96",
+      "name": "PAPUA TENGAH",
+      "iph": -0.43,
+      "andil": "CABAI RAWIT(-0.481736), CABAI MERAH(-0.0475355), BERAS(-0.018994)",
+      "rank": 33
+    },
+    {
+      "code": "81",
+      "name": "MALUKU",
+      "iph": -0.48,
+      "andil": "CABAI MERAH(-0.715515), CABAI RAWIT(-0.114342), TELUR AYAM RAS(-0.0514979)",
+      "rank": 34
+    },
+    {
+      "code": "31",
+      "name": "DKI JAKARTA",
+      "iph": -0.58,
+      "andil": "CABAI MERAH(-0.425104), BAWANG MERAH(-0.25141), DAGING AYAM RAS(-0.13915)",
+      "rank": 35
+    },
+    {
+      "code": "72",
+      "name": "SULAWESI TENGAH",
+      "iph": -0.83,
+      "andil": "CABAI MERAH(-1.07011), TELUR AYAM RAS(-0.0913252), BERAS(-0.0588255)",
+      "rank": 36
+    },
+    {
+      "code": "61",
+      "name": "KALIMANTAN BARAT",
+      "iph": -1.15,
+      "andil": "CABAI MERAH(-0.791807), CABAI RAWIT(-0.489054), DAGING AYAM RAS(-0.265295)",
+      "rank": 37
+    },
+    {
+      "code": "21",
+      "name": "KEPULAUAN RIAU",
+      "iph": -1.16,
+      "andil": "TAHU MENTAH(-0.333118), CABAI RAWIT(-0.32296), TEMPE(-0.262338)",
+      "rank": 38
+    }
+  ]
+}
