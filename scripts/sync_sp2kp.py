@@ -13,6 +13,15 @@ Catatan penting:
   Sesuaikan nama field pada build_payload() dengan skema asli API SP2KP
   (bisa dicek di app/Services/Sp2kpService.php pada repo SIGMA atau
   melalui tab Network browser saat membuka situs SP2KP Kemendag).
+
+  Jika GitHub Actions tetap diblokir WAF Kemendag ("Request Rejected"),
+  jalankan skrip ini dari komputer lokal ber-IP Indonesia memakai
+  Windows Task Scheduler (contoh: file sync_lokal.bat):
+    cd /d C:\path\ke\repo\pantau-harga-jateng
+    python scripts\sync_sp2kp.py
+    git add data\harga_harian.json
+    git commit -m "chore(data): update harga harian SP2KP"
+    git push
 """
 
 import argparse
@@ -38,9 +47,8 @@ DEFAULT_PROVINCE_CODE = "33"
 EWS_WASPADA = 1.0
 EWS_SIAGA = 3.0
 
-HEADERS = {
+GET_HEADERS = {
     "Accept": "application/json, text/plain, */*",
-    "Content-Type": "application/json",
     "Origin": "https://sp2kp.kemendag.go.id",
     "Referer": "https://sp2kp.kemendag.go.id/",
     "User-Agent": (
@@ -48,6 +56,11 @@ HEADERS = {
         "AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/124.0.0.0 Safari/537.36"
     ),
+}
+
+POST_HEADERS = {
+    **GET_HEADERS,
+    "Content-Type": "application/json",
 }
 
 
@@ -77,7 +90,7 @@ def parse_json_safely(resp: requests.Response, label: str):
 
 def fetch_variants(session: requests.Session) -> list:
     """Mengambil master daftar varian komoditas dari SP2KP."""
-    resp = session.get(URL_VARIANTS, headers=HEADERS, timeout=30)
+    resp = session.get(URL_VARIANTS, headers=GET_HEADERS, timeout=30)
     resp.raise_for_status()
     data = parse_json_safely(resp, "master/api/variant")
     # Antisipasi bungkus {"data": [...]} atau langsung list [...]
@@ -109,7 +122,7 @@ def fetch_daily_prices(
     variant_ids: list[int],
 ) -> dict:
     payload = build_payload(start_date, end_date, variant_ids)
-    resp = session.post(URL_DAILY_EXPORT, headers=HEADERS, json=payload, timeout=45)
+    resp = session.post(URL_DAILY_EXPORT, headers=POST_HEADERS, json=payload, timeout=45)
     if resp.status_code >= 400:
         print(
             f"[ERROR] HTTP {resp.status_code} dari endpoint export-variant-daily-json.\n"
