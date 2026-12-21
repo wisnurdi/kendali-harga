@@ -1,20 +1,3 @@
-"""
-Sinkronisasi harian harga komoditas SP2KP Kemendag RI -> data/harga_harian.json
-
-Cara pasang di repo GitHub:
-  Simpan file ini sebagai: scripts/sync_sp2kp.py
-
-Catatan penting:
-  Dua endpoint di bawah ini dirujuk dari README.md repo SIGMA (ipds3516/sigma):
-    - GET  https://api-sp2kp.kemendag.go.id/master/api/variant
-    - POST https://api-sp2kp.kemendag.go.id/report/api/average-price/export-variant-daily-json
-
-  Struktur JSON payload POST di bawah ini adalah CONTOH TEMPLATE.
-  Sesuaikan nama field pada build_payload() dengan skema asli API SP2KP
-  (bisa dicek di app/Services/Sp2kpService.php pada repo SIGMA atau
-  melalui tab Network browser saat membuka situs SP2KP Kemendag).
-"""
-
 import argparse
 import json
 import sys
