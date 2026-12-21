@@ -1,3 +1,20 @@
+"""
+Sinkronisasi harian harga komoditas SP2KP Kemendag RI -> data/harga_harian.json
+
+Cara pasang di repo GitHub:
+  Simpan file ini sebagai: scripts/sync_sp2kp.py
+
+Catatan penting:
+  Dua endpoint di bawah ini dirujuk dari README.md repo SIGMA (ipds3516/sigma):
+    - GET  https://api-sp2kp.kemendag.go.id/master/api/variant
+    - POST https://api-sp2kp.kemendag.go.id/report/api/average-price/export-variant-daily-json
+
+  Struktur JSON payload POST di bawah ini adalah CONTOH TEMPLATE.
+  Sesuaikan nama field pada build_payload() dengan skema asli API SP2KP
+  (bisa dicek di app/Services/Sp2kpService.php pada repo SIGMA atau
+  melalui tab Network browser saat membuka situs SP2KP Kemendag).
+"""
+
 import argparse
 import json
 import sys
@@ -22,9 +39,15 @@ EWS_WASPADA = 1.0
 EWS_SIAGA = 3.0
 
 HEADERS = {
-    "Accept": "application/json",
+    "Accept": "application/json, text/plain, */*",
     "Content-Type": "application/json",
-    "User-Agent": "PantauHargaJateng/1.0 (+GitHubActions)",
+    "Origin": "https://sp2kp.kemendag.go.id",
+    "Referer": "https://sp2kp.kemendag.go.id/",
+    "User-Agent": (
+        "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+        "AppleWebKit/537.36 (KHTML, like Gecko) "
+        "Chrome/124.0.0.0 Safari/537.36"
+    ),
 }
 
 
@@ -36,11 +59,27 @@ def get_ews_status(pct_change: float) -> str:
     return "aman"
 
 
+def parse_json_safely(resp: requests.Response, label: str):
+    content_type = resp.headers.get("Content-Type", "-")
+    try:
+        return parse_json_safely(resp, "export-variant-daily-json")
+    except ValueError:
+        snippet = (resp.text or "").strip()[:500]
+        print(
+            f"[DIAG] Respons '{label}' bukan JSON valid!\n"
+            f"       HTTP Status  : {resp.status_code}\n"
+            f"       Content-Type : {content_type}\n"
+            f"       Isi (500 chr): {snippet or '<kosong>'}",
+            file=sys.stderr,
+        )
+        raise
+
+
 def fetch_variants(session: requests.Session) -> list:
     """Mengambil master daftar varian komoditas dari SP2KP."""
     resp = session.get(URL_VARIANTS, headers=HEADERS, timeout=30)
     resp.raise_for_status()
-    data = resp.json()
+    data = parse_json_safely(resp, "master/api/variant")
     # Antisipasi bungkus {"data": [...]} atau langsung list [...]
     if isinstance(data, dict) and isinstance(data.get("data"), list):
         return data["data"]
