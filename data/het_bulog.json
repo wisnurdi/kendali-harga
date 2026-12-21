@@ -7,7 +7,7 @@
   "komoditas": [
     {
       "key_name": "premium",
-      "variant_id": 7,
+      "variant_id": 51,
       "name": "Beras Premium",
       "unit": "kg",
       "het": 14900,
@@ -15,7 +15,7 @@
     },
     {
       "key_name": "medium",
-      "variant_id": 6,
+      "variant_id": 52,
       "name": "Beras Medium",
       "unit": "kg",
       "het": 13500,
@@ -23,7 +23,7 @@
     },
     {
       "key_name": "sphp",
-      "variant_id": 8,
+      "variant_id": 1,
       "name": "Beras SPHP Bulog",
       "unit": "kg",
       "het": 12500,
@@ -31,9 +31,9 @@
     },
     {
       "key_name": "minyakita",
-      "variant_id": 47,
+      "variant_id": 18,
       "name": "Minyakita",
-      "unit": "liter",
+      "unit": "lt",
       "het": 15700,
       "het_source": "InitBulogCommodities.php & README.md SIGMA"
     }
