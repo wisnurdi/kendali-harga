@@ -1,9 +1,9 @@
 name: Sinkronisasi Harian Harga SP2KP
 
 on:
-  schedule:
-    # Berjalan otomatis setiap hari pukul 13:00 WIB (06:00 UTC)
-    - cron: '0 6 * * *'
+  # schedule:
+    ## Berjalan otomatis setiap hari pukul 13:00 WIB (06:00 UTC)
+    # - cron: '0 6 * * *'
   # Tombol "Run workflow" manual untuk pengujian
   workflow_dispatch:
 
